@@ -1,4 +1,4 @@
-<!-- This file mirrors site/README.html (the published sheet). Edit both together so they stay the same. -->
+<!-- This file mirrors site/wiki/README.html (the published sheet). Edit both together so they stay the same. -->
 
 # ꒰১WORKFLOW REFERENCE໒꒱ - “READ ME!”
 
@@ -143,8 +143,7 @@ The rest of this sheet explains all of the moving pieces and how to work/replica
 | GitHub Pages | GitHub | `main` changes | Publishes the repo's top folder at the github.io address, all on its own. |
 | Workflow `.github/workflows/neocities.yml` | GitHub's servers | any push to `main`, or the "Run workflow" button | Builds the log, commits it back, ships the site to Neocities. |
 | `scripts/build_log.py` | inside the workflow (Python 3) | step 1 of the workflow | Turns the notes in `log-entries/` into the log. |
-| `scripts/site.js`, `scripts/hit.js` | the visitor's browser | page load | The theme + language buttons and the clickable image areas. Not part of any pipeline, they just run in the browser. |
-| `scripts/upload_media.sh` | your PC (needs rclone) | you run it | Keeps the cloud holding only what the site actually uses, uploaded from `media/`. Runs `scripts/media_sync.py` under the hood. |
+| `scripts/site.js` | the visitor's browser | page load | The theme + language buttons. Not part of any pipeline, it just runs in the browser. |
 
 ### What the workflow yml script does, step by step
 
@@ -156,29 +155,12 @@ The rest of this sheet explains all of the moving pieces and how to work/replica
     - Running it twice is harmless, the second run just changes nothing.
     - If it breaks, you'll see the error in red under Annotations, but the site still deploys.
 3. **Commit rebuilt files.** If the log changed, the bot commits the `*.html` files as `github-actions[bot]` (message: `Rebuild log from log-entries [skip ci]`), does a `git pull --rebase` and pushes to `main`. That commit doesn't kick off another run, which is why the deploy happens in this same one.
-4. **Collect site files** - here is where we list all the files/folders we want the script to deploy. They get copied into a temporary `dist/` folder, same layout as the repo: `index.html`, `site/` (every other page, including `site/sonoro/`), `css/style.css`, `scripts/site.js`, `scripts/hit.js`, `media/masks/`, and `robots.txt` if it exists.
+4. **Collect site files** - here is where we list all the files/folders we want the script to deploy. They get copied into a temporary `dist/` folder, same layout as the repo: `index.html`, `site/` (every other page, including `site/sonoro/` and `site/wiki/`), `css/style.css`, `scripts/site.js`, and `robots.txt` if it exists.
 5. **Deploy to [Neocities](https://neocities.org/site/prataecera)** using the `NEOCITIES_API_TOKEN` secret stored on GitHub, with `cleanup: false` (so it never deletes anything on Neocities).
 
 ### What is not deployed to Neocities
 
-`scripts/build_log.py`, `log-entries/`, `.github/`, `.gitignore`, `resources/`, `README.md`, `scripts/upload_media.sh`, `scripts/media_sync.py`, and all of `media/` except `media/masks/` (the site uses the cloud hosted source).
-
-### The cloud and the repo
-
-**The repo holds all of our media; the cloud holds only what the site links to.** Audio is the exception: it lives only in the `pixote` cloud bucket, which nothing in the repo touches.
-
-`scripts/upload_media.sh` ([rclone](https://rclone.org/)) keeps it that way. It uploads every file the pages link to straight from `media/` (the repo version always wins), then clears out anything in the cloud that no page links to. Before it deletes anything, it saves a copy into `media/` if the repo doesn't have one yet, and it asks you to type `yes` first. Where things come from: `…/FAVICONS/<set>/<file>` ← `media/favicons/<set>/<file>`, and `…/WEBP_FONTE/<file>` ← the one file with that name anywhere else in `media/`.
-
-One-time setup:
- `brew install rclone`, then grab the **OpenStack RC file** from the Infomaniak Manager (Public Cloud, region `dc4-a`) and save it as `~/.config/prataecera/openrc.sh`, **outside the repo** (it has your login in it!).
-
-Adding a new image? Drop it in `media/`, link it on the page by its bucket address, run the script, commit. That's it.
-
-```
-bash scripts/upload_media.sh --plan      # what maps to what (no login, nothing changes)
-bash scripts/upload_media.sh --dry-run   # log in, show what a real run would do
-bash scripts/upload_media.sh             # do it (asks before deleting anything)
-```
+`scripts/build_log.py`, `log-entries/`, `.github/`, `.gitignore`, `resources/`, `README.md`, and all of `media/` (the site uses the cloud hosted source).
 
 ### Writing in two languages
 
@@ -313,7 +295,7 @@ Outro parágrafo em português.
 |---|---|---|
 | Add, fix or delete a log entry | [**A1**](#a1) (GitHub) or [**B5**](#b5) (notes from Git Bash) | The build handles the rest. |
 | Fix a typo or change a page | [**B**](#s5) (local) or [**A2**](#a2) (GitHub) | Remember to update the page's footer date. |
-| Change CSS, JS or masks (`css/`, `scripts/`, `media/masks/`) | [**B**](#s5) (local) | Test it locally first. |
+| Change CSS or JS (`css/`, `scripts/`) | [**B**](#s5) (local) | Test it locally first. |
 | Add several things at once | [**B**](#s5) | One commit, one deploy, done. |
 | Change something in the Neocities dashboard | **Avoid.** See [**C**](#s6) | Im tryna tell yall stay away from this! lol. |
 
@@ -537,7 +519,6 @@ git status -sb                       # expect:  ## main...origin/main  and nothi
 | `git clone <url>` | Copy the repo onto a new computer. |
 | `grep -rn "^<<<<<<<" .` | Find leftover merge-conflict markers (see [B3](#b3)). |
 | `python3 scripts/build_log.py` | Rebuild the log locally. You normally won't need this. |
-| `bash scripts/upload_media.sh` | Sync the cloud bucket with what the site uses. `--plan` or `--dry-run` to only show it. |
 
 ### First-time setup on a computer
 

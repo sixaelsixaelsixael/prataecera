@@ -6,7 +6,7 @@
    3. layout      path bar, page column, header images, footer
    4. components  panel, entry, tree, link list, downloads, prose, buttons
    5. languages   English / Portuguese switch
-   6. utilities   dark-mode invert, clickable-image cursor, hidden text
+   6. utilities   dark-mode invert, image hotspots, hidden text
 
    Borders: dashed = a panel, dotted = an entry inside a panel.
    Text sizes: --fs-s (dates, labels, footer), --fs-m (body), --fs-l (headings, reading). */
@@ -246,7 +246,6 @@ a:focus-visible, button:focus-visible {
 /* file tree on the sitemap */
 .tree, .tree ul { list-style: none; }
 .tree { line-height: 1.8; color: var(--text-2); }
-.tree ul { padding-left: 1.25rem; }
 .tree-prefix { color: var(--muted); white-space: pre; user-select: none; }
 .tree-star { color: var(--pink); }
 
@@ -369,9 +368,13 @@ html[data-lang=pt] body [lang="en"] { display: none !important; }
 /* dark mode: flip black-and-white artwork only (never colour images) */
 [data-theme=dark] .inv { filter: invert(1) hue-rotate(180deg); }
 
-/* image links that are clickable only on their visible parts (js/hit.js) */
-a.px { cursor: default; }
-a.px.hit { cursor: crosshair; }
+/* image hotspots: an outline of the drawing (svg) laid over the image.
+   Only the inside of the outline is a link; the rest of the picture is not. */
+.hotspot { position: relative; }
+.hotspot svg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.hotspot path { fill: transparent; fill-rule: evenodd; pointer-events: fill; cursor: crosshair; }
+.hotspot a:focus { outline: none; }
+.hotspot a:focus-visible path { stroke: var(--pink); stroke-dasharray: 4 3; vector-effect: non-scaling-stroke; }
 
 /* text for screen readers only */
 .vh {

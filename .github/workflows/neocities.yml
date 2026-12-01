@@ -47,15 +47,14 @@ jobs:
       - name: Collect site files
         run: |
           # dist/ mirrors the repo layout, so live URLs match the folders
-          # (e.g. /site/wiki.html, /site/sonoro/pixote.html).
-          # media/images and media/favicons are not deployed: pages load them
-          # from the Infomaniak bucket (scripts/upload_media.sh puts them there).
-          mkdir -p dist/css dist/scripts dist/media
+          # (e.g. /site/wiki/wiki.html, /site/sonoro/pixote.html).
+          # media/ is not deployed: pages load images + favicons from the
+          # Infomaniak bucket.
+          mkdir -p dist/css dist/scripts
           cp index.html dist/
           cp -r site dist/
           cp css/style.css dist/css/
-          cp scripts/site.js scripts/hit.js dist/scripts/
-          cp -r media/masks dist/media/
+          cp scripts/site.js dist/scripts/
           if [ -f robots.txt ]; then cp robots.txt dist/; fi
 
       - name: Deploy to Neocities

@@ -1,13 +1,12 @@
-/* Prata + Cera - theme + language buttons (placed in the path bar), and the
-   loader for clickable-image links. Loaded right after the path bar on every page.
+/* Prata + Cera - theme + language buttons (placed in the path bar).
+   Loaded right after the path bar on every page.
 
    Languages: both are written in the HTML (<span lang="en"> / <span lang="pt-BR">)
    and css/style.css shows only the chosen one. This script only switches the choice,
    plus the two things CSS cannot reach: the tab title (<title data-pt="...">) and
    image descriptions (<img data-alt-pt="...">). */
 (function () {
-  var d = document, h = d.documentElement, cs = d.currentScript;
-  var base = cs && cs.src ? cs.src.replace(/site\.js.*$/, '') : 'scripts/';
+  var d = document, h = d.documentElement;
   var store = {
     get: function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
     set: function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
@@ -89,15 +88,6 @@
     h.dataset.theme = n;
     store.set('theme', n);
     paint();
-  });
-
-  /* pixel-accurate link areas (only loads when a page uses data-mask links) */
-  onDom(function () {
-    if (d.querySelector('a[data-mask]')) {
-      var hs = d.createElement('script');
-      hs.src = base + 'hit.js';
-      d.head.appendChild(hs);
-    }
   });
 
   paint();
