@@ -1,55 +1,52 @@
 <!DOCTYPE html>
 <html lang="en">
-
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="robots" content="index,follow" />
-
-    <title data-i18n="t_sitemap">★ PORTAL // SITEMAP ★</title>
-
-    <!-- Preconnect to external CDN hosts -->
+    <title data-pt="★ PORTAL // MAPA DO SITE ★">★ PORTAL // SITEMAP ★</title>
+    <!-- Preconnect to the image/audio host -->
     <link rel="preconnect" href="https://s3.pub2.infomaniak.cloud" crossorigin />
-
-    <!-- External Stylesheet -->
+    <!-- Stylesheet -->
     <link rel="stylesheet" href="../css/style.css" />
-
-    <!-- Apply saved theme/language before first paint (prevents a flash) -->
+    <!-- Apply saved theme/language before first paint (prevents a flash). Same line on every page. -->
     <script>(function(){var d=document.documentElement,t,l;try{t=localStorage.getItem("theme");l=localStorage.getItem("lang")}catch(e){}d.dataset.theme=t==="dark"?"dark":"light";if(l==="pt"){d.dataset.lang="pt";d.lang="pt-BR"}})()</script>
-
     <!-- Favicon -->
     <link rel="icon" type="image/png" sizes="32x32" href="https://s3.pub2.infomaniak.cloud/object/v1/AUTH_b5666b81a83f47b18640be9b02448960/PRATA%20E%20CERA%20-%20ARQUIVO%20DE%20WEB%20UI/FAVICONS/passiflora_edulis_sims/passiflora_edulis_sims-32x32.png" />
     <link rel="apple-touch-icon" href="https://s3.pub2.infomaniak.cloud/object/v1/AUTH_b5666b81a83f47b18640be9b02448960/PRATA%20E%20CERA%20-%20ARQUIVO%20DE%20WEB%20UI/FAVICONS/passiflora_edulis_sims/passiflora_edulis_sims-192x192.png" />
   </head>
-
   <body>
+    <!-- Path bar (the theme + language buttons are added to it by scripts/site.js) -->
+    <nav class="path-bar" aria-label="path">
+      <p class="path"><span aria-hidden="true">~/</span> <a href="../index.html">prata+cera</a> <span aria-hidden="true">/</span> <span aria-current="page"><span lang="en">sitemap</span><span lang="pt-BR">mapa do site</span></span></p>
+    </nav>
     <script src="../scripts/site.js"></script>
 
-    <main class="portal-container">
-      
-      <!-- Top Banner Node -->
-      <header class="portal-header">
-        <a href="../index.html" data-mask="banner">
-          <img class="inv" src="https://s3.pub2.infomaniak.cloud/object/v1/AUTH_b5666b81a83f47b18640be9b02448960/PRATA%20E%20CERA%20-%20ARQUIVO%20DE%20WEB%20UI/WEBP_FONTE/morokuia_rama_web.webp" alt="Prata + Cera Main Portal Label" data-i18n-alt="a_portal" title="home//casa" fetchpriority="high" decoding="async" />
+    <main class="page">
+
+      <!-- Header image: home -->
+      <header class="page-head">
+        <a href="../index.html" title="home//casa" data-mask="banner">
+          <img class="head-img inv" src="https://s3.pub2.infomaniak.cloud/object/v1/AUTH_b5666b81a83f47b18640be9b02448960/PRATA%20E%20CERA%20-%20ARQUIVO%20DE%20WEB%20UI/WEBP_FONTE/morokuia_rama_web.webp" alt="Prata + Cera Main Portal Label" data-alt-pt="Rótulo do portal principal Prata + Cera" width="1350" height="750" fetchpriority="high" decoding="async" />
         </a>
       </header>
 
-      <!-- Sitemap / Tree View Card -->
-      <section class="sitemap-card">
-        <h2 data-i18n="sm_h2">★ [ROOT] / SITE_MAP_ARQUIVO</h2>
-        
-        <ul class="tree-view">
-          <!-- SONORO SECTION -->
-          <li class="tree-node">
+      <!-- Site map: the file tree -->
+      <section class="panel">
+        <div class="panel-head">
+          <h1 class="panel-title">★ <span lang="en">[ROOT] / SITE_MAP_ARQUIVO</span><span lang="pt-BR">[RAIZ] / MAPA_DO_SITE_ARQUIVO</span></h1>
+        </div>
+        <ul class="tree">
+          <li>
             <span class="tree-prefix">├──</span> <span class="tree-prefix">[dir]</span> <strong><a href="sonoro/landing.html">⋆಄&#42620;SONORO+</a></strong>
             <ul>
-              <li class="tree-node">
+              <li>
                 <span class="tree-prefix">├──</span> <span class="tree-prefix">[sub]</span> <em><a href="https://www.instagram.com/charliesilver_" target="_blank" rel="noopener noreferrer">charliesilver</a></em>
                 <ul>
-                  <li class="tree-node"><span class="tree-prefix">├──</span> <a href="sonoro/pixote.html">pixote&#128062;</a></li>
-                  <li class="tree-node"><span class="tree-prefix">├──</span> <a href="https://www.discogs.com/artist/18349407-charliesilver" target="_blank" rel="noopener noreferrer" data-i18n="sm_disc">discography♬⋆.˚</a></li>
-                  <li class="tree-node"><span class="tree-prefix">├──</span> <a href="sonoro/aovivo.html">ao vivo&#127776;</a></li>
-                  <li class="tree-node"><span class="tree-prefix">└──</span> <a href="wiki.html">wiki𝄞⨾</a></li>
+                  <li><span class="tree-prefix">├──</span> <span class="tree-star">☆</span> <a href="sonoro/pixote.html">pixote&#128062;</a></li>
+                  <li><span class="tree-prefix">├──</span> <span class="tree-star">☆</span> <a href="https://www.discogs.com/artist/18349407-charliesilver" target="_blank" rel="noopener noreferrer"><span lang="en">discography♬⋆.˚</span><span lang="pt-BR">discografia♬⋆.˚</span></a></li>
+                  <li><span class="tree-prefix">├──</span> <span class="tree-star">☆</span> <a href="sonoro/aovivo.html">ao vivo&#127776;</a></li>
+                  <li><span class="tree-prefix">└──</span> <span class="tree-star">☆</span> <a href="wiki.html">wiki𝄞⨾</a></li>
                 </ul>
               </li>
             </ul>
@@ -57,29 +54,17 @@
         </ul>
       </section>
 
-      <!-- Updates & Recent Changes Section -->
-      <section class="updates-card">
-        <div class="updates-header">
-          <h2 data-i18n="lg_h2">★ [log] / RECENT_UPDATES</h2>
-          <span class="meta-format" data-i18n="fmt">[DD.MM.YYYY]</span>
+      <!-- Log: recent updates -->
+      <section class="panel">
+        <div class="panel-head">
+          <h2 class="panel-title">★ [log] / <span lang="en">RECENT_UPDATES</span><span lang="pt-BR">ATUALIZAÇÕES_RECENTES</span></h2>
+          <p class="panel-sub">[DD.MM.<span lang="en">YYYY</span><span lang="pt-BR">AAAA</span>]</p>
         </div>
-        
-        <div class="updates-content">
 
-          <!-- TEMPLATE FOR NEW UPDATES: copy it, paste above the newest entry, edit.
-               Give every paragraph its own key (u3, u4, u5 ...) in data-i18n, then add the
-               same key with the Portuguese text to js/lang-pt.js. No Portuguese line for a
-               key means that paragraph simply stays in English. -->
-          <!--
-          <div class="update-item">
-            <span class="updates-date">[DD.MM.YYYY]</span>
-            <p class="update-text" data-i18n="u3">~ Log entry text goes here.. ~</p>
-          </div>
-          -->
-			
-			          <!-- AUTO-GENERATED from log-entries/ by scripts/build_log.py.
-               Do not edit between the markers; edit the note file instead. -->
-          <!-- LOG:START -->
+        <!-- AUTO-GENERATED from log-entries/ by scripts/build_log.py.
+             To add an update, add a note file to log-entries/ (see the read me).
+             Do not edit between the markers; edit the note file instead. -->
+        <!-- LOG:START -->
         <article class="entry" data-date="2026-10-03">
           <div class="entry-head"><span class="entry-date">[03.10.2026]</span></div>
           <p lang="en"><strong>~ &#169; NO RIGHTS RESERVED!&#8482; ~</strong></p>
@@ -103,37 +88,18 @@
         </article>
           <!-- LOG:END -->
 
-			
-            <div class="update-item" data-date="2026-10-03">
-            <span class="updates-date">[03.10.2026]</span>
-            <span class="update-text" data-i18n="u1t"><strong>~ &#169; NO RIGHTS RESERVED!&#8482; ~</strong><br>
-            The entire site is now a <a href="https://github.com/sixaelsixaelsixael/prataecera" target="_blank" rel="noopener noreferrer">repo</a> on <a href="https://sixaelsixaelsixael.github.io/prataecera/" target="_blank" rel="noopener noreferrer">GitHub</a>!</span>
-            <p class="update-text" data-i18n="u1b">In celebration of open-sourcing, feel free to download any of the assets you come across on your travels.. Add them to your own site or simply save them for your admiration. Minus the wiki link, the sitemap should be fully functional, so take a look around..𝄞𝄢 <br>
-			<p class="update-text">I've also started using <a href="https://git-scm.com/" target="_blank" rel="noopener noreferrer">Git</a> commands to do a lot of the tedious work, so the <a href="https://github.com/sixaelsixaelsixael/prataecera" target="_blank" rel="noopener noreferrer">repo</a> functions as an exact mirror of my <a href="https://neocities.org/site/prataecera" target="_blank" rel="noopener noreferrer">Neocities</a>. I plan on writing more about this <a href="https://github.com/sixaelsixaelsixael/prataecera/blob/main/README.md">architecture</a> for folks who would be interested in similar uses. Of course none of this would have been possible without the extensive list of resources shared within this wonderful network. So it is in my due diligence I honor that with reciprocity. 
-				<br>
-<p class="update-text">I've been thinking a lot about this digital age of information and how the landscape of sovereignty also traverses this space.. but more to come on that in the near future.. ~</p>
-          </div>
-
-            <div class="update-item" data-date="2026-09-30">
-            <span class="updates-date">[30.09.2026]</span>
-            <span class="update-text" data-i18n="u2t"><strong>~ Site is in ongoing development಄..</strong><br>
-            <p class="update-text"></p>am learning basic html/css/js with <a href="https://www.w3schools.com/" target="_blank" rel="noopener noreferrer">W3Schools</a> , utilizing <a href="https://en.wikipedia.org/wiki/Adobe_Dreamweaver" target="_blank" rel="noopener noreferrer">dreamweaver</a> and a bit of <a href="https://grapesjs.com/" target="_blank" rel="noopener noreferrer">GrapesJS..</a> i will update from time to time, make sure to check in once a moon!⋆.☽˚~</span>
-          </div>
-
-        </div>
-
-        <div class="updates-meta">
-          <span class="meta-label" data-i18n="sm_meta">changelog // system log 𑣲𝄞</span>
+        <div class="panel-foot">
+          <a href="../index.html">[↩] <span lang="en">HOME</span><span lang="pt-BR">INÍCIO</span></a>
+          <span><span lang="en">changelog // system log 𑣲𝄞</span><span lang="pt-BR">registro de alterações // log do sistema 𑣲𝄞</span></span>
         </div>
       </section>
 
     </main>
 
-    <!-- Global Footer -->
-    <footer class="custom-footer">
-      <p class="footer-meta">~ <span data-i18n="upd">Last updated</span> 30.11.2026 ~</p>
+    <!-- Footer -->
+    <footer class="site-footer">
+      <p class="footer-meta">~ <span lang="en">Last updated</span><span lang="pt-BR">Última atualização</span> 30.11.2026 ~</p>
       <p class="footer-brand">𝄞⨾ Prata+Cera… 978..★⋆𝄞⋆♡☆*:·ﾟ</p>
     </footer>
-
   </body>
 </html>

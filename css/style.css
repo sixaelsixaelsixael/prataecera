@@ -246,6 +246,7 @@ a:focus-visible, button:focus-visible {
 /* file tree on the sitemap */
 .tree, .tree ul { list-style: none; }
 .tree { line-height: 1.8; color: var(--text-2); }
+.tree ul { padding-left: 1.25rem; }
 .tree-prefix { color: var(--muted); white-space: pre; user-select: none; }
 .tree-star { color: var(--pink); }
 
