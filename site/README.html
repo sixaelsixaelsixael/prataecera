@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="index,follow" name="robots"/>
+  <meta content="Prata + Cera - site architecture : how the repo, GitHub Pages and Neocities fit together." name="description"/>
+  <title data-pt="★ LEIA-ME (˶ᵕ ᵕ˶)♡ ★">★ READ ME (˶ᵕ ᵕ˶)♡ ★</title>
+  
+  <!-- Preconnect to the image/audio host -->
+  <link crossorigin="" href="https://s3.pub2.infomaniak.cloud" rel="preconnect"/>
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="../css/style.css" />
+  
+  <!-- Apply saved theme/language before first paint (prevents a flash). Same line on every page. -->
+  <script>(function(){var d=document.documentElement,t,l;try{t=localStorage.getItem("theme");l=localStorage.getItem("lang")}catch(e){}d.dataset.theme=t==="dark"?"dark":"light";if(l==="pt"){d.dataset.lang="pt";d.lang="pt-BR"}})()</script>
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" sizes="32x32" href="https://s3.pub2.infomaniak.cloud/object/v1/AUTH_b5666b81a83f47b18640be9b02448960/PRATA%20E%20CERA%20-%20ARQUIVO%20DE%20WEB%20UI/FAVICONS/babhelemoji/babhelemoji-32x32.png" />
+  <link rel="apple-touch-icon" href="https://s3.pub2.infomaniak.cloud/object/v1/AUTH_b5666b81a83f47b18640be9b02448960/PRATA%20E%20CERA%20-%20ARQUIVO%20DE%20WEB%20UI/FAVICONS/babhelemoji/babhelemoji-192x192.png" />
+ </head>
+ <body>
+
+  <!-- Path bar (the theme + language buttons are added to it by scripts/site.js) -->
+  <nav class="path-bar" aria-label="path">
+   <p class="path"><span aria-hidden="true">~/</span> <a href="../index.html">prata+cera</a> <span aria-hidden="true">/</span> <a href="wiki.html">wiki</a> <span aria-hidden="true">/</span> <span aria-current="page"><span lang="en">read me (˶ᵕ ᵕ˶)♡</span><span lang="pt-BR">leia-me (˶ᵕ ᵕ˶)♡</span></span></p>
+  </nav>
+  <script src="../scripts/site.js"></script>
+
+  <main class="page">
+
+   <!-- Header image: home -->
+   <header class="page-head">
+    <a href="../index.html" title="home//casa" data-mask="banner">
+     <img class="head-img inv" src="https://s3.pub2.infomaniak.cloud/object/v1/AUTH_b5666b81a83f47b18640be9b02448960/PRATA%20E%20CERA%20-%20ARQUIVO%20DE%20WEB%20UI/WEBP_FONTE/morokuia_rama_web.webp" alt="Home" data-alt-pt="Início" width="1350" height="750" fetchpriority="high" decoding="async"/>
+    </a>
+   </header>
+
+   <!-- The sheet (English only) -->
+   <section class="panel">
+    <article class="entry">
+     <!-- The sheet (English only). Sections: h2 = numbered section, h3 = part of a section. -->
+     <div class="prose sheet">
+
+      <h1>꒰১WORKFLOW REFERENCE໒꒱ - “READ ME!”</h1>
+      <p class="sheet-meta">~★ written 19.10.2026 ★~ current flow as of last commit ✦ ݁˖</p>
+      <p class="sheet-meta">[+uma versão em português está em desenvolvimento também!]</p>
+
+      <h1>~(˶ᵕ ᵕ˶)♡~</h1>
+      <p class="divider" aria-hidden="true">♬ ｡･:*:･ﾟ✧･ﾟ:*:･｡ ♬ ｡･:*:･ﾟ✧･ﾟ:*:･｡ ♬</p>
+      <p class="indent">Prata + Cera is a memory archive kept in the open: sound+visuals, notes, some odds+ends.. Started in September of 2026, the domain is built mostly in logs ~ Things get added, dated and left in place. In theory, the site grows synonymously with self as a developing record of where we've been and what we've learned along the way.</p>
+      <p class="indent">The domain is comprised of hand-written html + css with very minor javascript.. and it can be run barebones as well for those who choose. There are no frameworks, no trackers, no analytics.. we don't run adds.. we don't use traffic automation and we do not engage in the modern transactional ecosystem of internet consumption. There are no paywall infrastructures built into this site; every file lives in a public repository, and the assets are free to use at your leisure ~ "no rights reserved".</p>
+      <p class="indent">We encourage the organic nature of experimental learning.. nothing here is meant to be force fed.. ~ explore at your own pace + see what you find ⋆.☽˚~</p>
+	  <p class="divider" aria-hidden="true">♬ ｡･:*:･ﾟ✧･ﾟ:*:･｡ ♬ ｡･:*:･ﾟ✧･ﾟ:*:･｡ ♬</p>
+<div class="art" aria-hidden="true"><pre>                                         
+	                                  #
+                                        ####
+                                       #++##
+                                       +++++#                                                                                +--++#####+++
+                                        ++++#                                                                             #++#######+++++++##
+                                        ++++#                                                                          #++++++++++++++####++++#
+                                        +++##                                                                        #+++###############+++++++
+                                        ++##                                                                       +###++++++++++++++++##+#####
+                                        ++###                              #+#                                   -+++#++++++#############+###++
+                                        #+####  +####++#++++++-++++++++-------+#                                -+++++#######+##++#########+###
+                 # ####+++###+----++++++++--++++---++#++++++-++++#----------+--#                               -+#++++##+++++####+++###+###+###
+  ##++++++++#-+++++++#+++##++++++++#++##++#########################++++++---+++#                              +++#++##++++########+++######++++
+ ##+++######+-######-+###++########+#####-+##+--########+++##++###-#+---+##+#--+                            ++++######+###+++++++###########+++
+###--#######+-++-+#+-+##+---+#####+---###-+#+----#####+---+##-+##+-#+-++-+++-.-+#                         ++++####+++++++++#####++#####+######+
+###--#######+-+##-+--##+-+#+-+####+-+-+##-+#--##-+###+--+####-+##+-#+-#+--+--++-#                      ++++++##+++###++##########+######+##+##+
+###--########-+##+--###-+##+-+####--#-+##-+--+##+-##+--######--##+-#--##--+-+++-#                     --+##+++++###++#+++++###++##++####++#####
+###--########-+##+--##+-+###-+####--#--#+-+--###+-##--+######------#--++----+#+-#                   --+#++++++##++++##++#++#++#++##++#####+####
+ ##--########-+##----#+-+##+-+####-+#+-++-+--###+-##--#######-----+#--------+++-+                  --+++++++###+++##++##++++##+##+##+######+#+#
+###+-+#######-+#+-+#-+#--+#+-####+-##+---+#--###-+##--#######-+##-+#--##--+--+--##               --+#++++++###++#+####+++++###++#++######+#+##+
+###+------###--#++######+---+####+-###+--##+-----###+-#######-+##-+#--##--#----+##               -+#++++####+++##+##++++##+#+##+#++######+##+##
+++##+-+++#########+#######+#################+--+####+--+++###-+##++#++##--+#+++++#              -+#+++###+++++##++##+####+++++++##++#####++#+-+
+++###############+-+####################+##########-+#+---+##-+##-+#+--++##++++++#             -+++++##+++++##+++###+#########+++#+++#####++++#
+#+################++###############################+-###+####-+##+##++#+----++++##           -++++++##+++++#++++########++##++##+####++###++++#
+################++####++++#######+++########+---###+-####----+######-+##--++#+++##     ------+#######++++++++####++###++##+++#+##++###++###++++
+######----------+++#+------+####---+++######----+##+-###++++-+##++#+--#+---+##--#     ++++++++++#####++#+++#+++#+++++++#####+#++++++##+++#+---+
++#####++-+--+---+#-+#++-++---##+-+##+-#####+--#--+#+-###+-##+-##--#+--#+-+--#---+#    ++++++++++++###++++#+++++#++++   +#+++#######+++----++---
+#+########-+#####+-+##+-+##--##--####++####+-+##-+#+-###-+##+-#+-++---#--#+---++-#     ++++++++++++##++++++--+++++++    -+++++#++--+#+---##++++
+++########-+#####+-+##+-##+-+##-+####++####+-+##-+#+-###-++#-+#++#--+-+--+----#-+#       ++++++++++++++++++##+--++++    ++######+-+#+---+#+++++
+++########-+#####+-+##+-+--+###-+###+++####+-+##+-#-+###-+++-+#-##+#+-+-------+--#        +++++++++++++++++##+++++++     -#+##++-----+#+++++###
+ +########-+#####+-+##+----+###++###+-#####+-+##+---###+-###-++-####+-+-##--+-+-+#         +++++++++++++++##++++#+++     -+-+++-+++--+##++++#++
+ +########++#####+-###+-##+-+##+++#+-+#####+-####++####+-##+-+++####-++-##-++---#          ++++++++++++++#+++######+     --+##--#+++-+##+###+--
+ +########++#####+-###+-###++-+#++++++#####+-##########+-###+#++####-+#+##-+#+++#          ++++++++++#++##+++#++####+    --+##---+#+++-+++##+-+
+ +########++######-###++#####+-##++++#####++-###########+###########+############           ++++++++++++#+++##+++++#+    ---+++-+##++##+++++++-
+ +#########################################+##+--+#+-##++#####################+#             +++++++++###+-+#+-----++++  +++++++-+++####++###++
+ ############################################+-+####++#-+##++#################+#             ++++++++###+--##++----------+++-+-#+--#####++###+#
+ ++##########################################++#####+-++###+-##################               +++++####++++##+---++------+###+-+##++###+++++++#
+  #########################################+#++++++++--+########++##########+##                ++++######++#+++++##++++++++++#--+#++++#+++###++
+  #####################################+++-+##+--+++#++##+++++++----++++#####                   +++++#######+++++#####++###++++#+##+++##++#####
+    ##++++++++####+++###+#++++++++++++++-+############+ +##+##### # #                             +++++#####++++++++++#+++++++++##+#++##++#####
+      ##############                     #######                                                     +########+++#####++++###+--+++##+##++###++
+                                         ####+###                                                       +###++++++ ##++#++++##+##++###++###++++
+                                         ####+###                                                        #######   +++++##+++##+##+###++####++#
+                                         ####+##                                                                  ++++-++++####+++++###+####++#
+                                         ####+##                                                               ++++++++++#####+++++#####++##++#
+                                         ####+##                                                     ----------++--++-++++++#############+####+
+                                         ####++#                                                   ------+--------++--+++++###++++#############
+                                          ###++#                                                   ------+++++++-------+++-+--+++##+###########
+                                          ###++#                                                    ++++++++++-----------+++++-+---+##+########
+                                          #+#++#                                                       #++####--+++--------+++-++-++###########
+                                          ###++#                                                              +++++++-++++-+----#++++#++#++####
+                                           #####                                                                    #+-              ++++#++###
+                                           #                                                                                                +##</pre></div>
+
+      <p class="divider" aria-hidden="true">♬ ｡･:*:･ﾟ✧･ﾟ:*:･｡ ♬ ｡･:*:･ﾟ✧･ﾟ:*:･｡ ♬</p>
+
+      <p>This sheet explains:</p>
+      <ul>
+        <li>how the <a href="https://github.com/sixaelsixaelsixael/prataecera" target="_blank" rel="noopener noreferrer">repo</a>, <a href="https://sixaelsixaelsixael.github.io/prataecera/" target="_blank" rel="noopener noreferrer">GitHub Pages</a>, <a href="https://neocities.org/site/prataecera" target="_blank" rel="noopener noreferrer">Neocities</a> &amp; the local <code>pecweb</code> folder fit together,</li>
+        <li>what each script does,</li>
+        <li>what to do for each way of making a change,</li>
+        <li>basic troubleshooting + git commands.</li>
+      </ul>
+
+      <p>If u want to jump straight in: sections <span class="n"></span> <a href="#s4">★ 4 + 5 ★</a> cover the 2 main routes we use⋆.☽˚~ and sections <span class="n"></span> <a href="#s8">★ 8 + 9 ★</a> cover first time set up, frequently used commands and troubleshooting tips/remedies.</p>
+
+      <ul class="toc">
+        <li><span class="n">1</span> <a href="#s1">Architecture</a></li>
+        <li><span class="n">2</span> <a href="#s2">The pieces</a></li>
+        <li><span class="n">3</span> <a href="#s3">Which route do I use?</a></li>
+        <li><span class="n">4</span> <a href="#s4">Route A - commit directly on GitHub</a> ★</li>
+        <li><span class="n">5</span> <a href="#s5">Route B - commit from Git Bash</a> ★</li>
+        <li><span class="n">6</span> <a href="#s6">Route C - edit directly on Neocities</a></li>
+        <li><span class="n">7</span> <a href="#s7">Bring your local folder in line with GitHub</a></li>
+        <li><span class="n">8</span> <a href="#s8">Command reference</a> ★</li>
+        <li><span class="n">9</span> <a href="#s9">Troubleshooting</a> ★</li>
+        <li><span class="n">~</span> <a href="#rules">Rules of thumb</a></li>
+      </ul>
+
+      <p class="divider" aria-hidden="true">♬ ｡･:*:･ﾟ✧･ﾟ:*:･｡ ♬ ｡･:*:･ﾟ✧･ﾟ:*:･｡ ♬</p>
+
+      <h2 id="s1">1. Architecture</h2>
+      <p class="indent">The site lives on a physical external SSD where everything is written and edited manually by self. We run <a href="https://git-scm.com/" target="_blank" rel="noopener noreferrer">Git</a> commands to "add, push, pull, commit" changes among a few others. The <a href="https://github.com/sixaelsixaelsixael/prataecera" target="_blank" rel="noopener noreferrer">GitHub repository</a> serves as the open sourced mirror of the local files. Every change "pushed" to the repository is published twice - once to <a href="https://neocities.org/site/prataecera" target="_blank" rel="noopener noreferrer">Neocities</a> (prataecera.com) and another to <a href="https://sixaelsixaelsixael.github.io/prataecera/" target="_blank" rel="noopener noreferrer">GitHub Pages</a> (sixaelsixaelsixael.github.io/prataecera). This is done by a small workflow script (this same script also builds our lognotes from plain txt/md files.) <br></p>
+      <p class="indent">All of our site media files live in a separate cloud storage bucket (via <a href="https://www.infomaniak.com/en/hosting/public-cloud" target="_blank" rel="noopener noreferrer">Infomaniak</a>) and are individually hyper-linked by address. <em>This will eventually become a sovereign self hosted cloud server running in my room.. alongside the self hosted server that runs the entire site ~ still a WIP. </em>Every page on the site is written with both languages (en+pt) side by side, using a navigation bar button to pick which is active.<br></p>
+      <p class="indent">The rest of this sheet explains all of the moving pieces and how to work/replicate them for your own site if you chose to do so.</p>
+      <pre class="code">  phone / browser                      +-----------------------------+
+  (edit on github.com)  ------------&gt;  |   GITHUB repo  (branch main)|  &lt;---- git push ----  local pecweb
+                                       |   the master copy           |
+                                       |                             |  ----- git pull ---&gt;  (Git Bash)
+                                       +--------+-------------+------+
+                                                |             |
+                              (automatic)       |             |  (on every push to main)
+                                                v             v
+                                        GitHub Pages     GitHub Action
+                                        github.io        neocities.yml
+                                        mirror                |
+                                                              |  1. build the log (scripts/build_log.py)
+                                                              |  2. bot commits the rebuilt files back to main
+                                                              |  3. copy site files into dist/
+                                                              |  4. upload dist/ to Neocities
+                                                              v
+                                                        Neocities  -&gt;  your domain
+
+++++++ cloud bucket (images + audio): pages link to it by address. images also live in the repo (media/); audio is cloud only.+++++++++</pre>
+      <blockquote>
+        <p>All arrows point one way. The only arrow that flows to the repo is the bot's commit in step 2, that pushes to the <a href="https://github.com/sixaelsixaelsixael/prataecera" target="_blank" rel="noopener noreferrer">GitHub repo</a> (<code>main</code> branch) from ur local directory, and not <em>into</em> the local directory (see <a href="#s4">section 4</a>).</p>
+      </blockquote>
+
+      <h2 id="s2">2. The pieces</h2>
+      <div class="table-wrap">
+      <table class="stars">
+        <thead><tr><th>Piece</th><th>Runs where</th><th>Starts when</th><th>What it does</th></tr></thead>
+        <tbody>
+        <tr><td>Git + Git Bash</td><td>your PC</td><td>you type a command</td><td>Keeps track of every change, sends it up to GitHub and pulls it back down.</td></tr>
+        <tr><td>GitHub repo</td><td>github.com</td><td>-</td><td>Holds every file + the whole history.</td></tr>
+        <tr><td>GitHub Pages</td><td>GitHub</td><td><code>main</code> changes</td><td>Publishes the repo's top folder at the github.io address, all on its own.</td></tr>
+        <tr><td>Workflow <code>.github/workflows/neocities.yml</code></td><td>GitHub's servers</td><td>any push to <code>main</code>, or the "Run workflow" button</td><td>Builds the log, commits it back, ships the site to Neocities.</td></tr>
+        <tr><td><code>scripts/build_log.py</code></td><td>inside the workflow (Python 3)</td><td>step 1 of the workflow</td><td>Turns the notes in <code>log-entries/</code> into the log.</td></tr>
+        <tr><td><code>scripts/site.js</code>, <code>scripts/hit.js</code></td><td>the visitor's browser</td><td>page load</td><td>The theme + language buttons and the clickable image areas. Not part of any pipeline, they just run in the browser.</td></tr>
+        <tr><td><code>scripts/upload_media.sh</code></td><td>your PC (needs rclone)</td><td>you run it</td><td>Keeps the cloud holding only what the site actually uses, uploaded from <code>media/</code>. Runs <code>scripts/media_sync.py</code> under the hood.</td></tr>
+        </tbody>
+      </table>
+      </div>
+
+      <h3>What the workflow yml script does, step by step</h3>
+      <ol>
+        <li><strong>Checkout.</strong> Grabs a copy of the <a href="https://github.com/sixaelsixaelsixael/prataecera" target="_blank" rel="noopener noreferrer">repo's</a> files.</li>
+        <li><strong>Build log</strong> (<code>python3 scripts/build_log.py</code>, marked <code>continue-on-error</code>).
+          <ul>
+            <li>Reads every <code>.md</code> / <code>.txt</code> note in <code>log-entries/</code>, newest first.</li>
+            <li>Rewrites what sits between <code>&lt;!-- LOG:START --&gt;</code> and <code>&lt;!-- LOG:END --&gt;</code> in <code>site/sitemap.html</code> (en + pt side by side).</li>
+            <li>Bumps the sitemap's "Last updated" footer to today (Belo Horizonte time), <strong>but only if the log actually changed.</strong> Every other page keeps its own date.</li>
+            <li>Running it twice is harmless, the second run just changes nothing.</li>
+            <li>If it breaks, you'll see the error in red under Annotations, but the site still deploys.</li>
+          </ul>
+        </li>
+        <li><strong>Commit rebuilt files.</strong> If the log changed, the bot commits the <code>*.html</code> files as <code>github-actions[bot]</code> (message: <code>Rebuild log from log-entries [skip ci]</code>), does a <code>git pull --rebase</code> and pushes to <code>main</code>. That commit doesn't kick off another run, which is why the deploy happens in this same one.</li>
+        <li><strong>Collect site files</strong> - here is where we list all the files/folders we want the script to deploy. They get copied into a temporary <code>dist/</code> folder, same layout as the repo: <code>index.html</code>, <code>site/</code> (every other page, including <code>site/sonoro/</code>), <code>css/style.css</code>, <code>scripts/site.js</code>, <code>scripts/hit.js</code>, <code>media/masks/</code>, and <code>robots.txt</code> if it exists.</li>
+        <li><strong>Deploy to <a href="https://neocities.org/site/prataecera" target="_blank" rel="noopener noreferrer">Neocities</a></strong> using the <code>NEOCITIES_API_TOKEN</code> secret stored on GitHub, with <code>cleanup: false</code> (so it never deletes anything on Neocities).</li>
+      </ol>
+
+      <h3>What is not deployed to Neocities</h3>
+      <p><code>scripts/build_log.py</code>, <code>log-entries/</code>, <code>.github/</code>, <code>.gitignore</code>, <code>resources/</code>, <code>README.md</code>, <code>scripts/upload_media.sh</code>, <code>scripts/media_sync.py</code>, and all of <code>media/</code> except <code>media/masks/</code> (the site uses the cloud hosted source).</p>
+
+      <h3>The cloud and the repo</h3>
+      <p><strong>The repo holds all of our media; the cloud holds only what the site links to.</strong> Audio is the exception: it lives only in the <code>pixote</code> cloud bucket, which nothing in the repo touches.</p>
+      <p><code>scripts/upload_media.sh</code> (<a href="https://rclone.org/" target="_blank" rel="noopener noreferrer">rclone</a>) keeps it that way. It uploads every file the pages link to straight from <code>media/</code> (the repo version always wins), then clears out anything in the cloud that no page links to. Before it deletes anything, it saves a copy into <code>media/</code> if the repo doesn't have one yet, and it asks you to type <code>yes</code> first. Where things come from: <code>…/FAVICONS/&lt;set&gt;/&lt;file&gt;</code> ← <code>media/favicons/&lt;set&gt;/&lt;file&gt;</code>, and <code>…/WEBP_FONTE/&lt;file&gt;</code> ← the one file with that name anywhere else in <code>media/</code>.</p>
+      <p>One-time setup: <br>
+	  <code>brew install rclone</code>, then grab the <strong>OpenStack RC file</strong> from the Infomaniak Manager (Public Cloud, region <code>dc4-a</code>) and save it as <code>~/.config/prataecera/openrc.sh</code>, <strong>outside the repo</strong> (it has your login in it!).</p>
+      <p>Adding a new image? Drop it in <code>media/</code>, link it on the page by its bucket address, run the script, commit. That's it.</p>
+      <pre class="code">bash scripts/upload_media.sh --plan      # what maps to what (no login, nothing changes)
+bash scripts/upload_media.sh --dry-run   # log in, show what a real run would do
+bash scripts/upload_media.sh             # do it (asks before deleting anything)</pre>
+
+      <h3>Writing in two languages</h3>
+      <p>Every page has both languages written side by side, right in the HTML:</p>
+      <pre class="code">&lt;span lang="en"&gt;Last updated&lt;/span&gt;&lt;span lang="pt-BR"&gt;Última atualização&lt;/span&gt;
+&lt;p lang="en"&gt;An English paragraph.&lt;/p&gt;
+&lt;p lang="pt-BR"&gt;Um parágrafo em português.&lt;/p&gt;</pre>
+      <ul>
+        <li><code>css/style.css</code> only shows the language the visitor picked, the EN / PT button just flips it.</li>
+        <li>Anything with <strong>no</strong> <code>lang</code> attribute shows up in both (names, hardware lists, lines that mix languages).</li>
+        <li>CSS can't switch two things: the tab title (<code>&lt;title data-pt="..."&gt;</code>) and image descriptions (<code>&lt;img alt="..." data-alt-pt="..."&gt;</code>), so <code>scripts/site.js</code> takes care of those.</li>
+        <li>Edit both languages together, in the same commit. There's no separate translation file to keep in sync.</li>
+      </ul>
+
+      <h3 id="notes">The note format (for <code>log-entries/</code>)</h3>
+      <p>Name the file <code>YYYY-MM-DD-short-slug.txt</code> (or <code>.md</code>), like <code>2026-10-19-first-note.txt</code>. Inside, it looks like this:</p>
+      <pre class="code">Short title
+
+English paragraph. Links work like <a href="https://www.youtube.com/watch?v=GDSpP405O00&amp;list=PL0ti6xOf18N4wluF146iSelgR0eQPyHMs&amp;index=11" target="_blank" rel="noopener noreferrer">[this](https://example.com)</a>.
+
+Another English paragraph.
+
+---pt---
+Título curto
+
+Parágrafo em português. Links: <a href="https://www.youtube.com/watch?v=b8iVbNYk8QI&amp;list=PLetmEwoT2Lew" target="_blank" rel="noopener noreferrer">[isto](https://example.com)</a>.
+
+Outro parágrafo em português.</pre>
+      <ul>
+        <li>The Portuguese part is optional, whatever's missing just stays in English.</li>
+        <li>If a file's name doesn't look like <code>YYYY-MM-DD-slug.md/.txt</code>, it gets skipped with a yellow warning (<code>.gitkeep.txt</code> included, that one's fine).</li>
+      </ul>
+      <blockquote>
+        <p>Don't hand-edit anything between the <code>LOG:START</code> / <code>LOG:END</code> markers, the next build just overwrites it.</p>
+      </blockquote>
+
+      <div class="art" aria-hidden="true"><pre>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⡀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠠⣦⣲⣪⣺⣪⣺⣢⣠⣀⡀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠺⠺⠺⡺⡺⣾⣺⣾⣻⣲⣢⡀⠂⠀⠺⡢
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⠀⠀⠀⠀⣨⣾⣺⣾⣺⣦⡀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠺⡊⠀⡠⡂⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⠂⠀⠀⠀⣠⣾⣺⡾⠚⠺⣺⣾⣢⡀⠀⠀⠀⠀⠀⠀⠀⠀⡀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⡂⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⡀⣠⡲⠂⠀⠀⠀⣀⣲⣾⣻⡾⠋⠀⠀⠀⠈⣺⣺⣦⡀⠀⡀⠀⣺⣦⠀⠀⠀⠢
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡢⡂⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⣠⡺⠂⠀⠀⠀⠂⠀⠀⠀⣠⣲⣾⡻⡺⠋⠀⠀⠀⠀⠀⠀⠨⣻⣾⡆⡀⡂⣸⣻⣾⣢⡀⠀⠀⠢⡀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⡂⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⡚⠂⠀⠀⠀⠀⠀⠀⠀⠀⡺⡾⠛⠊⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠺⣾⣿⡂⠠⣺⣻⣾⣻⡂⠀⠀⠀⡠⡀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⡂⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠺⣿⡆⠈⣾⣻⣾⣻⣦⡀⡀⠀⡀⣢⡀⡀⡀⠂⡀
+⠀⠀⠀⠀⠠⡚⡀⠀⣀⡀⠀⠀⠀⠀⡀⡂⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⠂⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠚⠃⠀⣺⣿⣾⣿⣾⡂⡠⠂⠂⠊⣢⠀⡀⡢⡂⠀⡀⠀⡀⠀⠀⠀⠀⠀⡀
+⠀⠀⠀⠀⣀⡺⡢⣾⣿⡂⠀⠀⠀⠀⡀⡂⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⣀⣀⣀⣠⣠⣠⣀⣀⡀⡀⠀⠀⠀⢨⣿⣾⣻⣾⡂⠀⠀⠀⠀⡪⡂⡠⡂⡀⠀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀
+⠀⠀⠀⠀⣨⣾⡂⠻⣿⡆⠀⠀⠀⠀⡀⡂⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠺⣾⣺⣾⣺⣾⣻⣾⣻⣾⣻⣾⣺⣦⣦⣾⣻⣾⣻⡾⠂⠀⠀⠀⠀⣠⣺⡂⠀⡀⠀⡀⠀⡀
+⠀⠀⠀⠀⠀⠺⠂⠀⠸⡏⠀⠀⠀⠀⡀⡂⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠊⠚⠻⡺⡻⣾⣺⣾⣺⣾⣻⣾⣻⣾⣻⣾⣻⡂⠀⡀⠂⡢⠂⡺⡻⡾⠂⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⡀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠂⠀⠀⠀⠀⡀⡂⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠈⠈⠊⠛⣺⣻⣾⣻⣾⡋⠀⠀⠀⠀⠀⠀⠀⠀⣢⡂⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⣾⣿⡧
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣲⡢⠀⡀⡂⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣰⣾⣻⣾⣻⡾⠂⠀⠀⠀⠀⠀⠀⠀⠀⡨⡂⡀⠀⡀⠀⠀⠀⠀⠀⠀⣀⣾⣿⣾⣿⡆
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠀⠀⡀⠂⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣺⣻⣾⣻⣾⡻⡂⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⡢⣢⡺⣪⡂⠀⠀⠀⠀⣠⣺⣾⣻⣾⣿⡂
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⠀⡀⡂⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣺⣾⣻⣾⡛⠊⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⡪⣺⡪⠊⠊⠀⠀⠀⠀⣺⣾⣻⣾⣻⣾⡋
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⠂⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣸⣻⣾⡿⠂⠀⡀⠀⠀⠀⠀⠺⣾⣲⣦⣢⣀⡀⡀⠈⡂⠀⠀⠀⠀⠀⣸⣻⣾⣻⣾⣻⡮
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⡂⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡾⠛⠊⠀⠀⠀⠀⠀⠀⠀⠀⠀⠸⣻⣾⣻⣾⣻⣦⣢⡂⠀⠀⠀⠀⢠⣾⣻⣾⣺⣾⡿⠂
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⡂⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠺⣻⣾⣺⣾⣻⣾⣲⣤⡀⠀⣺⣾⣺⣾⣺⡾⠂
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⡂⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠂⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠺⣻⣾⣺⣾⣻⣾⣻⣾⣻⣾⣺⣾⡛
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠀⠀⡢⡂⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠺⡻⣾⣿⣾⣺⣾⣺⣺⣺⣾⣢⣦⣠⣀⡀⡀⡀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⡂⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡪⠈⠊⠛⠺⣺⣾⣺⣾⣺⣾⣺⣾⣻⣾⣺⣶⣲⣦⣢⣀⡀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠂⠀⠀⡀⡂⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⣢⣠⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡂⠀⠀⠀⠀⠀⠈⠺⣾⣺⣾⣺⣾⣺⣾⣺⣺⣺⣺⣺⣺⣺⣢⡀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡢⡂⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣪⣺⣪⣢⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡢⠀⡠⠂⠀⠀⠀⠀⠀⠈⠈⠛⠺⠺⠺⠺⡾⠺⡺⠺⠺⠚⠊⠊
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠠⣾⡦⠀⡀⡂⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣪⣺⣪⡺⣢⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⣾⠂
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⡂⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣪⡺⣪⡺⣪⣲⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡸⠂
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⡂⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣪⣺⣪⣺⣪⣺⡂⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡂
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⡂⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠨⣺⣪⡺⣪⣺⡂⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⣪⡀⣀⣀⡀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⡂⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠺⣪⡪⣪⣺⡂⠀⠀⠀⠀⣀⣠⣠⣢⣺⣺⣺⣾⣺⣪⡺⠂
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⡂⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⣠⣠⣠⣠⣠⣠⣠⣠⣀⡀⡀⡀⡀⠈⣪⡺⣪⣺⣪⣀⣠⣲⣺⣺⣪⡺⣺⣺⣺⣺⡺⠊
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⡂⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠚⡪⣺⣪⡺⣪⡺⣪⡺⣪⣺⣪⡺⣢⣺⣪⣺⣪⣺⣺⣺⣪⡺⣪⣺⣪⣺⣪⡺⡪⠊
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⡂⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠊⠺⣪⣺⣪⣺⣪⣺⣪⡪⣪⣺⣪⣺⣪⣺⣪⣺⣪⣺⣺⣺⡺⠚⣪⠂
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⡂⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠈⠚⠺⠺⡪⡺⡪⠺⠺⠚⠊⠪⠈⠈⠈⠈⠈⠀⠀⡠⠂
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⠂⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡂⠀⠀⠀⠀⠀⡠⠂
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠺⣾⣲⣦⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⠀⡀⠀⡀⣠⣢⡂⠠⡀⠀⠀⠀⡀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠠⣺⡢⠀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⣺⣺⣺⣺⣦⣢⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⣢⣺⣺⣺⡂⠀⡂⡀⣂⡀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠺⣾⣺⣺⣺⣢⣂⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⣺⣪⡺⣪⣺⡺⠀⠀⠀⠺⡺⡀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠺⣺⣺⣺⣪⣺⣲⡂⠀⠀⠀⠀⠀⠀⢀⣰⣺⣺⣪⣺⣪⡺⠀⠀⠀⠀⡀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⡂⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⠀⠀⠀⠘⣺⣺⣪⣺⣪⣺⣢⠀⠀⠀⠀⣠⣺⣺⣺⣺⣺⣺⡊⠀⠀⠀⠀⡀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⠂⠀⢠⣠⡀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠺⣺⣺⣪⣺⣺⣢⡀⣀⣺⣺⣪⣺⣪⣺⡾⠊⠀⠀⠀⠀⡠⠂
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⡂⠀⠈⣪⡺⣢⣂⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠺⣪⣺⣪⡺⣪⡺⣪⣺⣪⣺⡺⠊⠀⠀⠀⠀⠀⡀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⡂⠀⠀⣪⣺⣪⡺⣢⣂⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⡀⠀⠈⣺⣪⡺⣪⣺⣪⣺⡺⠊⠀⠀⠀⠀⠀⠀⡀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠂⠀⠀⡀⡂⠀⠀⠀⣺⣪⡪⣪⣺⣢⡂⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⣪⣺⣂⣠⣺⣺⣪⣺⣪⡺⡊⠀⠀⠀⠀⠀⠀⠀⠀⠊
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⡂⠀⠀⠀⠈⣪⡺⣪⡺⣪⣺⣢⡀⠀⠀⠀⠀⠀⠀⠀⠀⣀⣠⣺⣺⣺⣺⣪⡺⣪⣺⣪⡺⠂⠀⠀⠀⠀⠀⠀⠀⠀⠀⠂
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⡂⠀⠀⠀⠀⠨⣺⣪⡺⣪⡺⣪⣢⡀⠀⠀⠀⠀⠀⣀⣢⣺⣺⣪⣺⣪⡺⣪⣺⣪⡺⠊⠀⠀⠀⠀⠀⡀⠀⠀⠀⡀⠂
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⡂⠀⠀⠀⠀⠀⠈⣪⣺⣪⡪⣪⣺⡆⠀⠀⠀⠀⣠⣺⡺⣪⣺⣺⣺⣪⣺⡪⠚⠊⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠠⣲⡦⠀⠀⠂⠀⠀⠀⠀⠀⠀⠈⠺⣪⡺⣪⡺⣺⡀⠀⣀⣺⣺⣪⣺⣺⣺⡺⠊⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡺⣾⡺⠂
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠺⣪⡪⣪⡺⣢⡺⣪⡪⣪⣺⡪⠊⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡠⠊⠈⠂
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⣪⡺⣪⡺⣪⡪⣪⡺⡪⠊⠀⠀⠀⠀⠀⠀⠀⠀⠀⠠⡠⠀⠀⠀⠀⡀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⣠⣢⣢⡺⣪⡺⣪⡺⣪⡪⡪⡚⠊⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡢⡂⡀⡀⠂⠀⠀⠀⠀⠀⡀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⣠⣺⣪⡺⣪⡺⣪⡪⣪⡪⣪⡪⡪⠊⠀⠀⠂⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡪⡢⡀⠀⠀⠀⠀⠀⠀⡀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⣲⣪⡺⣪⣪⣪⣪⣪⣺⣪⣺⣪⡺⠊⠊⠀⠀⠀⠀⠀⠀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⡀⠂⠀⠢⡢⡀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠚⠪⠺⡪⠺⠪⠺⠊⠚⠊⠊⠊⠈⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡂⠀⠀⠀⠀⠀⠀⠀⡠⠂⠀⠀⠀⠀⠀⠊⠀⠀⠀⠀⠀⠀⡀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⠀⡀⠀⠀⡀⠀⠂⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡂
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡠⡢⠀⠂
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⠺⠂
+
+⠀⠀⠀⠀⠂⠒⠂⠢⣀⡀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⣢
+⠀⠀⠀⠂⠀⠈⠀⠂⠢⡀⣨
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⡢⡂
+⠀⠀⠀⠀⠀⠀⠀⠀⡠⡊
+⠀⠀⠀⠀⠀⠀⡀⠀⡊⠂⡀
+⠀⠀⠀⠀⡀⡂⣢⣦⣦⣢⣢⡢⡠⡀⡀
+⠀⠀⣠⣪⣪⣾⣿⣪⣨⣿⣾⣺⣾⣪⡂
+⠀⣠⣺⣾⣾⣿⣿⣿⣿⣿⣮⣺⣾⣿⣦⡂⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⠀⡀
+⠠⣺⣾⣿⣿⣿⣾⣻⣿⣿⣪⣺⣾⣿⣿⡢⣢⣢⣢⣢⣠⡀⠀⠀⠀⠀⠀⠀⡠⡂⣢⣢⣢⣢⣢⡢⣢⡂⡀⡀
+⠨⣻⣿⣿⣿⣿⣾⣿⣿⣻⣾⣺⣾⣿⣾⣺⣾⣺⣾⣺⣾⣾⡂⠀⠀⠀⣠⣺⣪⣺⣾⣺⣾⣺⣪⣺⣺⣺⣮⣢⡢⡀
+⠀⣻⣿⣿⣿⣿⣿⣿⣾⣿⣾⣿⣿⣿⣾⣾⣾⣿⣾⣺⣾⣿⣮⡂⢠⣺⣾⣾⣾⣿⣾⣻⣾⣺⣪⣺⣺⣺⣾⣿⣮⡢⡂
+⠀⠈⣺⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣻⣾⣿⣿⣿⣾⣿⣾⣿⣿⣲⣺⣾⣾⣿⣿⣿⣾⣿⣾⣺⣾⣺⣾⣺⣾⣿⣿⣾⣢⡂
+⠀⠀⠀⠊⠺⡻⣿⡻⡿⡻⠊⣪⣾⣾⣾⣿⣿⣿⣿⣿⣾⣾⣾⡾⣾⣿⣾⣿⣿⣿⣿⣿⣾⣿⣾⣻⣾⣿⣾⣿⣿⣿⣾⡪⡀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⣾⡿⣋⣺⣾⣻⣾⣿⣻⣻⣫⣾⣾⣿⣾⣿⣾⣾⣾⣿⣾⣿⣾⣿⣾⣿⣾⣿⣿⣿⣿⣿⣾⣺⡂
+⠀⠀⠀⠀⠀⠀⢀⣰⡾⠋⠀⣰⣾⠋⣸⣿⠈⠛⠊⠛⠊⢪⣮⠊⣺⣿⣿⣾⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣾⣺⡂
+⠀⠀⠀⠀⠀⣠⣾⠋⠀⣠⣾⡿⠂⠀⣺⣿⠀⠀⠀⠀⠀⠸⣿⡀⢸⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣾⣺⡂
+⠀⠀⠀⠀⣾⡿⠂⠀⣠⣾⡾⠂⠀⠀⢸⡋⠀⠀⠀⠀⠀⠈⣫⠀⠸⣿⣿⣺⣿⣿⣿⣿⣿⣿⣿⣿⣾⣿⣿⣿⣿⣻⣾⡺
+⠀⠀⣠⣾⡋⠀⠀⣸⣾⡛⠀⠀⠀⠀⣸⣯⠀⠀⠀⠀⠀⠀⣺⡂⠀⣺⡆⠈⠊⠺⣺⣻⣿⣻⣿⣿⣾⣻⣾⡻⡺⠚⠊
+⠀⣠⣾⡋⠀⣠⣾⡿⠂⠀⠀⠀⠀⠀⢸⣿⠀⠀⠀⠀⠀⠀⢸⡆⠀⣺⣿⠀⠀⠀⠀⠈⠈⠈⢺⣿⡎⠈
+⠀⠺⠋⠀⣰⣿⣿⠃⠀⠀⠀⠀⠀⠀⠈⠋⠀⠀⠀⠀⠀⠀⠀⠋⠀⣺⣿⡂⠀⠀⠀⠀⠀⠀⠨⣿⣿⡀
+⠀⠀⠀⢸⣿⡿⠂⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠸⣿⡆⠀⠀⠀⠀⠀⠀⠀⣻⣿⡂
+⠀⠀⠀⠀⠈⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠻⠃⠀⠀⠀⠀⠀⠀⠀⠈⠻⠋</pre></div>
+
+      <h2 id="s3">3. Which route do I use? <span class="kao">( ╹ -╹)?</span></h2>
+      <div class="table-wrap">
+      <table class="stars">
+        <thead><tr><th>I want to...</th><th>Use</th><th>Notes</th></tr></thead>
+        <tbody>
+        <tr><td>Add, fix or delete a log entry</td><td><a href="#a1"><strong>A1</strong></a> (GitHub) or <a href="#b5"><strong>B5</strong></a> (notes from Git Bash)</td><td>The build handles the rest.</td></tr>
+        <tr><td>Fix a typo or change a page</td><td><a href="#s5"><strong>B</strong></a> (local) or <a href="#a2"><strong>A2</strong></a> (GitHub)</td><td>Remember to update the page's footer date.</td></tr>
+        <tr><td>Change CSS, JS or masks (<code>css/</code>, <code>scripts/</code>, <code>media/masks/</code>)</td><td><a href="#s5"><strong>B</strong></a> (local)</td><td>Test it locally first.</td></tr>
+        <tr><td>Add several things at once</td><td><a href="#s5"><strong>B</strong></a></td><td>One commit, one deploy, done.</td></tr>
+        <tr><td>Change something in the Neocities dashboard</td><td><strong>Avoid.</strong> See <a href="#s6"><strong>C</strong></a></td><td>Im tryna tell yall stay away from this! lol.</td></tr>
+        </tbody>
+      </table>
+      </div>
+
+      <h2 id="s4">4. Route A - commit directly on GitHub (website or phone)</h2>
+
+      <h3 id="a1">A1. Add, edit or delete a log note</h3>
+      <ol>
+        <li>On the <a href="https://github.com/sixaelsixaelsixael/prataecera" target="_blank" rel="noopener noreferrer">repo</a> page, open <code>log-entries/</code> (if the folder's gone, just type <code>log-entries/</code> in the file name when you create a file and GitHub makes it).</li>
+        <li>Make a new file named like <code>2026-10-19-my-note.txt</code> (or open an existing one).</li>
+        <li>Write your note in the <a href="#notes">format above</a>.</li>
+        <li>Commit <strong>straight to the <code>main</code> branch</strong> (not "create a new branch").</li>
+      </ol>
+      <p>About a minute later the workflow (<a href="#s2">section 2</a>) has rebuilt the log and deployed. To take an entry down, just delete its note file and commit.</p>
+
+      <h3 id="a2">A2. Edit any other file on GitHub</h3>
+      <p>Open the file, make your change, commit to <code>main</code>.</p>
+      <p>Footer dates do <strong>not</strong> change by themselves for ordinary page edits - make sure 2 edit the date in the footer in the same commit.</p>
+
+      <h3>After any Route A commit</h3>
+      <ul>
+        <li><strong>Your local folder is now behind GitHub</strong> (the bot adds its own commit too).</li>
+        <li>So run <code>git pull</code> before you touch anything locally.</li>
+        <li>Peek at the <strong>Actions</strong> tab: green check = deployed.</li>
+      </ul>
+
+      <h2 id="s5">5. Route B - commit from Git Bash in your local <code>pecweb</code> folder</h2>
+
+      <h3 id="b0">B0. Start of every session</h3>
+      <pre class="code">cd "/path/to/pecweb"    # or type "cd " and drag the folder in
+                        # Windows: right click the folder, open Git Bash
+git status -sb          # shows "behind N" if GitHub has newer commits
+git pull                # bring them down BEFORE you edit anything</pre>
+
+      <h3 id="b1">B1. The standard flow</h3>
+      <pre class="code">git pull                           # 1. latest from GitHub first
+                                   # 2. edit your files
+git status                         # 3. see what changed
+git add .                          # 4. stage everything
+git commit -m "what I changed"     # 5. snapshot with a note
+git push                           # 6. upload; both sites update</pre>
+
+      <h3 id="b2">B2. After your push</h3>
+      <p>From here the workflow does its thing (<a href="#s2">section 2</a>). If you added a note, the bot commits the rebuilt log, which means <strong>your local folder is behind again, so <code>git pull</code> before your next edit.</strong></p>
+
+      <h3 id="b3">B3. <code>git pull</code> refuses: "Your local changes would be overwritten"</h3>
+      <p>Don't panic, Git is just protecting your uncommitted edits to a file that GitHub also changed.</p>
+      <pre class="code">Pull blocked
+ |
+ +-- The listed files are edits you MADE ON PURPOSE and want to keep
+ |      git add &lt;files&gt;
+ |      git commit -m "my edits"
+ |      git pull            (if Git reports a conflict, see below)
+ |
+ +-- The listed files are unwanted or damaged local changes
+ |      cp &lt;file&gt; ../&lt;file&gt;.backup      (safety copy first)
+ |      git restore &lt;file&gt;
+ |      git pull
+ |
+ +-- Not sure
+        git diff &lt;file&gt;                 (read the changes)
+        or:  git stash  -&gt;  git pull  -&gt;  git stash pop</pre>
+      <p>If you get a conflict, the file will have <code>&lt;&lt;&lt;&lt;&lt;&lt;&lt; HEAD</code> … <code>=======</code> … <code>&gt;&gt;&gt;&gt;&gt;&gt;&gt;</code> in it. Open it, keep the version you want, delete the three marker lines, then <code>git add .</code> and <code>git commit</code>.</p>
+
+      <h3 id="b4">B4. <code>git push</code> is rejected ("fetch first")</h3>
+      <p>GitHub has a newer commit than you (usually the bot's). Just <code>git pull</code>, then <code>git push</code> again. If an editor pops up asking for a merge message, save and close it.</p>
+
+      <h3 id="b5">B5. Notes from Git Bash (batch)</h3>
+      <p>Drop your note files into <code>log-entries/</code> with the right names, then do <a href="#b1">B1</a>. Everything in that one commit goes live together, and you never have to run <code>build_log.py</code> yourself.</p>
+
+      <h3>Local-only habits</h3>
+      <ul>
+        <li>Only edit files in an editor set to <strong>UTF-8 without BOM</strong>. Saving as ANSI turns all the accents and symbols into <code>?</code>.</li>
+        <li>If you run <code>python3 scripts/build_log.py</code> locally to test, it'll edit <code>site/sitemap.html</code> and its footer date. The bot does the same thing on GitHub anyway, so don't commit your local build results unless you mean to.</li>
+      </ul>
+
+      <h2 id="s6">6. Route C - edit directly on Neocities</h2>
+      <p><strong>Nothing flows from Neocities back to GitHub.</strong> There's no pipeline for that (none has been written), so anything you change or upload in the Neocities dashboard only exists on Neocities.</p>
+      <div class="table-wrap">
+      <table class="stars">
+        <thead><tr><th>What you did on Neocities</th><th>What happens at the next deploy</th></tr></thead>
+        <tbody>
+        <tr><td>Edited a file that the workflow deploys</td><td>It'll probably get <strong>overwritten</strong> by the repo's version, since the deploy re-uploads any file that's different.</td></tr>
+        <tr><td>Uploaded a file the workflow does not deploy</td><td>It stays, since <code>cleanup</code> is <code>false</code>.</td></tr>
+        <tr><td>Deleted a file that the workflow deploys</td><td>It comes right back at the next deploy.</td></tr>
+        <tr><td>Nothing, but you moved or renamed the file in the repo</td><td>The new copy goes up, but the old one <strong>sticks around</strong> at its old address (<code>cleanup</code> is <code>false</code> again). Delete it by hand in the Neocities dashboard.</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p>If you did edit something on Neocities and want to keep it:</p>
+      <ol>
+        <li>Download (or copy) the file from Neocities.</li>
+        <li>Put it in the same spot in your local <code>pecweb</code> folder.</li>
+        <li>Commit and push it (<a href="#s5">Route B</a>).</li>
+      </ol>
+
+      <h2 id="s7">7. Bring your local folder in line with GitHub (one time)</h2>
+      <p>For when GitHub has the version you want and your local copy is behind or messed up.</p>
+      <pre class="code">cd "/path/to/pecweb"
+git status -sb                       # what differs right now
+git diff &gt; ../local-changes.patch    # safety copy of uncommitted edits to tracked files
+git fetch origin                     # download GitHub's latest; touches none of your files
+git reset --hard origin/main         # tracked files become identical to GitHub
+git status -sb                       # expect:  ## main...origin/main  and nothing else</pre>
+      <ul>
+        <li><code>git reset --hard</code> <strong>throws away uncommitted edits to tracked files</strong>, that's why we save the safety copy first. If there's a file you only made locally and want to keep, copy it somewhere else first.</li>
+        <li>It won't touch untracked or ignored files (audio, <code>.psd</code>, <code>_notes/</code>).</li>
+        <li>Any <code>??</code> lines left in <code>git status</code> are just untracked files, delete them or ignore them.</li>
+        <li>Gentler option: <code>git restore &lt;file&gt;</code> on just the files you need, then <code>git pull</code>.</li>
+      </ul>
+
+      <div class="art" aria-hidden="true"><pre>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡠⡂⡢⡂⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡂⡀⡀⡀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡪⣢⣢⡂⡂⠀⡀⠀⡀⠀⠀⡂⡀⠀⠀⠀⠀⣪⡂⠂⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⠀⡀⠀⡀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⠀⠀⠀⠀⠀⠀⠂⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⡺⣺⡪⡂⡀⡂⠂⡀⠀⡀⠂⡀⡂⡀⡀⡠⡺⣪⡂⠀⠀⠀⠀⡀⡀⡀⡀⡀⣀⣠⣲⣶⣶⡦⠂
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⡀⡀⠀⡠⡢⡢⡂⡀⠀⠀⠀⠀⠀⡠⡢⡀⠀⠀⠂⡂⡂⡪⡺⣢⡂⡀⠀⠂⡂⡀⠀⡠⡂⣠⡺⡂⣪⡊⡢⡢⡀⡀⣢⣢⣾⣾⣾⣾⣿⣿⣿⣿⡻⠂
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⠀⠀⠀⣺⡺⡂⡊⡊⠀⡀⡀⡢⡢⡂⡀⡢⠊⣢⡢⡂⠀⡠⠂⣢⡪⣢⡊⡊⡪⡂⠀⡀⡂⡀⡊⣢⣲⡾⡻⣪⡺⡂⡂⣢⣺⣾⣻⣾⣿⣿⣿⣾⣿⣾⣿⡪⠂⠀⠀⡀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠂⡀⠀⡀⠪⣺⡊⡢⡊⡀⠀⡀⠈⡂⠀⠀⠪⣢⡀⡪⡪⡀⡂⣠⡢⡊⡊⡊⡢⡢⡪⡪⡂⡠⡂⡢⣢⣾⡪⣠⣺⣺⡪⣺⣾⣾⣿⣿⣿⣾⣿⣿⣿⣾⣿⣿⣿⣪⡢⡀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡂⡀⠀⡀⡺⣮⡪⡪⡊⡀⠀⠀⠀⠠⡢⡀⠀⡨⡺⣢⡊⡀⡪⣪⡂⠀⡚⡂⡪⡢⡂⣢⣾⣾⣢⣢⣾⣿⣾⣪⡪⡪⡪⡪⡺⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣾⣢⣢⡀⡀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⠂⡀⡂⡀⣪⣾⣪⡂⠂⠂⣢⡀⠀⠀⠂⣢⡂⡀⣪⣺⡂⡢⡺⡢⠂⡢⡊⡺⡊⡢⡂⣺⣿⣿⣿⣾⣿⣿⡻⡪⡪⣪⡪⡢⣺⣾⣿⣾⣿⣿⣿⣿⣻⣾⣿⣾⣿⣾⣺⡪⠂⡀⠂⡀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⡂⡀⡂⡀⠂⣢⣺⣪⡊⡂⡂⡀⠪⡺⡢⡀⠀⠈⡪⣢⡊⡪⡂⡠⡂⡀⣀⣢⣢⡂⠀⡀⠀⡈⠺⣿⣿⣿⣿⡿⠂⡀⡊⡪⡊⣢⣺⣿⣿⣾⡻⣪⣺⣾⣿⣿⣿⣿⣿⡢⡺⡢⠀⡀⠀⣠⡂⡀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡠⡂⡀⡪⡂⠂⡪⡚⣪⣪⡢⡊⡢⣂⡠⡂⡀⡂⡀⠊⣪⡂⡢⡊⡢⡂⣢⣺⣿⣿⣦⣢⡀⡂⡀⡀⣺⣿⣿⣿⡢⡂⣠⣪⣢⣪⣺⡻⡪⡺⡪⡊⣢⣺⣿⣿⣿⣿⣿⡻⡢⡺⡂⠀⠀⡲⣾⡂⡀⠂
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡠⡂⡀⡂⡢⡂⣠⡀⡀⠚⣪⡢⣢⡈⡺⡺⡂⠀⠀⠀⠀⡂⡀⠂⡂⠂⣪⣻⣾⣻⣿⣿⣾⡢⡂⡺⣺⣿⣿⡫⡂⠂⣺⣿⣾⣿⣿⡢⡂⠂⡠⡺⡪⡺⣺⣺⣾⣿⣾⡺⡂⡂⡀⠀⠀⣨⣮⡂
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⠊⡂⡊⣨⡢⣢⡂⡀⡊⡪⡢⣢⡀⠀⡂⡀⠂⡀⡀⡀⠀⡀⠀⣺⣾⣾⣻⣿⣻⣮⣺⣢⡂⡪⣺⣿⡂⡀⠀⣺⣿⣿⣿⣿⣿⣢⡂⡀⡀⡢⡺⣺⣻⣾⣿⣯⡂⡂⠂⠀⣠⣢⡊⡢⡂⠀⠀⡀⠀⡀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⡂⡀⠀⠀⠀⡀⡀⡀⡀⡈⠊⠂⡺⣺⣾⣾⡺⡢⡀⡂⡂⡀⠂⡂⡂⡀⠊⠪⡻⣾⡻⡾⠊⡪⡺⣾⡂⡀⡺⣿⡂⡀⡂⡂⡺⣺⡪⣪⣻⣮⡂⡂⠊⡢⡪⡪⡻⣾⣻⡪⡂⡠⡂⣢⡺⡊⡪⡪⡂⡠⡢⡂⡀⡀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠂⠀⠂⡢⡂⡠⡂⡂⡪⡢⡢⡢⡂⡪⣺⣪⡊⡪⡪⡂⡊⡢⡂⡀⠂⡀⠂⡀⠂⡀⡂⡀⠂⡀⡪⣪⣺⣢⣺⣾⡂⡀⡀⣢⣺⣮⣺⣾⣿⣿⡮⡀⠂⡀⡪⣾⡺⣺⣺⣪⣢⣾⡺⣪⡺⡊⠂⡠⡪⡂⡂⡀⠊⠂⠂
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡂⠂⡂⡊⣢⡊⣪⡪⣪⣺⣦⣪⡪⡪⡪⡊⡢⡂⡀⡂⡀⡢⡢⡂⡀⡂⡀⡂⡢⡂⡢⡂⡀⡪⣪⣺⣺⣾⣾⣿⡢⡪⣺⡊⡀⡺⣿⣿⣿⣿⡂⡂⡀⡪⡢⡪⡪⣺⣪⡺⡺⡊⡪⣪⣢⡺⡪⡊⡢⡊⡂
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠂⡀⠀⡠⡂⡈⠊⡊⡊⡊⡚⣊⣺⣪⣺⡪⡊⡢⡂⡂⠂⡀⡊⡂⡊⡢⠂⡂⡂⡂⡂⡢⡪⡢⡪⡪⡺⣪⣿⣾⣿⣿⣿⡢⠊⡀⠂⡀⠂⡪⡻⡻⡋⡂⡂⣠⡂⡀⠊⡪⡊⣢⣾⣾⡺⡺⡊⡂⡂⡀⠀⡀⠀⠀⠀⡀
+⠀⠀⠀⠀⠀⠀⠀⠀⡀⡀⣠⣢⣢⣢⣢⣲⣦⣾⣾⣾⣾⣺⣾⣿⣾⡪⡪⡪⡢⡂⡂⡂⡀⡂⡀⡂⡀⡂⡀⡂⡢⡂⣢⡪⡪⡢⡢⡪⣾⣿⣿⣿⣿⣿⣢⡂⡀⡀⡀⡂⡀⠂⡀⣢⣶⣾⣿⣿⡦⠂⡀⠂⠊⠊⡀⡀⡀⡀⡀⡂⡀⡀⡀⡂⡢⡂⡀
+⠀⠀⠀⡀⣀⣠⣦⣺⣾⣾⣿⣿⣿⣿⣾⣿⣿⣿⣾⣿⣾⣿⣾⣻⡻⡪⡢⡢⡢⡢⡢⡂⡢⡂⡀⡂⡢⡢⡢⡂⣢⡺⣪⡪⡪⡊⣪⡪⣪⣻⣿⡻⡿⡻⣾⡢⣢⡺⡺⡺⣢⡪⣢⣺⣾⣿⡾⡋⡀⠂⡀⡀⡀⡂⡀⡂⡀⡀⡀⡀⡀⠀⠀⠀⡀⡀⡀⡀⡀⡀⡀
+⣠⣢⣶⣾⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣾⣿⣾⣾⣦⣪⣢⡪⡢⡂⡂⡊⡢⡊⡪⡊⡢⡊⡂⡂⡪⡪⡪⡊⡢⡪⣪⡪⡪⡺⡢⡊⡀⠊⣺⣿⣮⡪⣢⣺⣾⣾⣮⣾⣾⡋⡂⠀⡀⠂⡀⠂⡀⡂⡂⡊⡊⡊⡊⡲⡢⡢⡀⡀⡀⠂⡠⡊⡂
+⠺⡻⡿⡻⣿⣿⣿⣿⣿⣿⣿⣿⣿⣻⣾⣿⣿⣿⣿⣻⣿⣻⣿⣻⣪⡪⡪⡊⡪⡪⡢⡊⡢⡪⣢⡂⡠⡂⡢⡂⣢⡪⡂⡊⡢⡪⣺⣺⡪⡪⡢⡂⡀⡂⣪⣿⣿⣾⡪⡺⣿⣿⣿⡋⡂⠀⡀⡀⡀⠂⡀⡂⡀⡊⡪⣊⡊⡊⡂⡪⡢⡂⡪⣺⣦⡢⣢⡂⡂⠂
+⠀⠀⠀⠀⠀⠊⠺⡻⣾⡿⣿⣿⣿⡻⡪⡺⣾⡻⣾⣻⣾⡾⣮⡺⡪⡊⡪⡚⡢⡊⡢⡪⡢⡪⡢⡪⡢⡂⡂⡊⣪⡺⣪⡪⡢⡪⣺⡻⣢⡪⣪⡢⡂⡂⣪⣿⣿⣿⣾⣦⡈⠊⡀⠀⡀⡂⡀⠂⡀⡂⡀⡂⡢⡊⣢⡺⡪⡪⣢⡂⡀⡊⡊⡺⡺⣺⣾⡻⡂
+⠀⠀⠀⠀⠀⠀⠀⡀⣪⣺⡾⠊⡀⡀⡀⠀⠀⠀⡀⡊⠈⠀⡀⠀⣠⣺⡺⡺⣪⡪⡪⡊⡢⡪⡢⡪⡢⡢⡢⡂⡂⡊⡪⡪⡢⡊⡪⡪⡪⡪⡪⡊⡢⡂⣪⣿⣿⣿⣿⣿⣿⣦⡢⠀⡀⠂⡀⠂⡀⡂⡀⡢⡪⡪⣪⣺⣺⡺⣪⣺⣪⣺⣾⣾⡾⡺⡪⠂
+⠀⠀⠀⠀⠀⠀⡀⡺⡺⣻⣢⣢⡢⠺⣶⣢⣠⣢⣠⣢⣢⣢⣦⣺⣾⡺⣪⡢⣪⣪⣦⣾⣾⡊⡪⡊⡠⡂⡢⡂⡢⡂⡢⡊⡪⡪⣢⡢⣢⡪⡢⡪⣢⣺⣾⣿⣿⣿⣿⣿⣿⣿⡊⠂⡀⡂⡀⡂⡂⡊⡪⣺⣪⣺⣺⣻⣾⣮⣮⣺⣾⡋⡪⡪⡢⡊
+⠀⠀⠀⠀⠀⠀⡀⡂⡢⡊⡊⠊⠀⠀⠀⠈⡪⡻⣻⣻⣾⣿⣿⣿⣾⣾⣾⣿⣿⣻⣪⡪⡢⡪⡪⡂⡂⡂⡀⡂⡀⠂⡢⡂⡢⡊⡊⡊⡪⡪⡪⡊⡢⡊⡪⡻⣿⡻⡊⡊⡊⠂⡀⡂⡢⣢⡢⡊⡢⡺⣢⣪⣺⣺⣾⣿⣾⣾⣺⣻⣾⣺⣦⡪⡂⡀⡀
+⠀⠀⠀⠀⠀⠀⠀⠊⠀⠀⡀⠀⠀⠀⡀⠀⣠⣺⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣾⡻⡢⡂⡀⡂⡀⡂⡂⠂⡂⡂⡀⡀⡀⡂⡂⡂⡢⡂⡠⡊⡀⡂⡂⡂⡢⡂⡀⡂⡀⠂⡀⡂⡀⠂⣢⡪⣪⡺⣪⣢⣪⣺⣺⣺⣿⣿⣿⣿⣾⣿⣿⣿⣮⣺⣾⣶⣢⣢⡀
+⠀⠀⠀⠀⠀⠀⠀⠂⠀⠀⠀⠀⡀⣢⣢⣾⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣻⣾⣺⣪⡂⡢⡂⡢⡊⡢⡂⡂⡂⡢⡂⡢⡂⡂⡂⡀⡂⡀⡂⡢⡊⡂⡂⡠⡂⡂⡂⡂⡂⡀⡂⡢⡢⡂⡊⡢⡊⡪⡻⣾⣺⣾⣺⣾⣿⣿⣿⣿⣿⣾⣿⣿⣿⣾⣿⣾⣿⣾⣦⣢⡀⡀⠂
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⣢⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣾⣿⣾⣿⣿⣺⣾⣺⣪⡪⡂⡂⡢⡂⡢⠂⡠⡪⡢⡪⡂⡂⡀⠂⡀⠂⡢⡊⡢⡂⡂⡂⡢⡂⡠⡂⡀⠂⡀⠂⡀⠂⡂⠊⡢⡺⣾⣾⣪⣺⣺⣿⣾⡻⣺⣻⣾⣻⣿⣿⣿⣿⣿⣿⣾⣿⣿⣿⣶⣦⡀⠀⡀
+⠀⠀⠀⠀⠀⠀⠀⠀⡠⣺⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣻⡾⡻⣻⣻⣾⣿⣿⣿⣿⣿⣮⣺⣮⣺⡪⡊⡂⡢⡢⡢⡪⡊⡠⡂⡀⡂⡀⡂⡢⡂⡢⡪⡂⡊⡂⡢⣢⡢⣢⡂⡀⡂⡂⠀⠀⠀⣢⡀⠈⡺⡊⡺⣪⡚⡻⣻⡮⡺⡺⣺⣺⣻⣿⣿⣾⣿⣿⣿⣿⣿⣿⣿⣿⡦⡀
+⠀⠀⠀⠀⠀⠀⠀⠂⡨⣺⣿⣿⣿⣿⣾⡻⡻⡛⡪⡫⡊⠊⣠⣺⣾⣿⣾⣿⣾⣾⣿⣿⣿⣻⣺⡺⡂⠀⡢⡊⡢⡺⡪⡊⡢⡂⡢⡢⡢⡪⡪⡊⡪⡊⡢⡂⡂⡪⣪⡪⣺⡢⡂⡀⡢⡢⡀⠀⡪⡂⡀⠈⣢⡂⡊⠂⡀⡈⡂⠂⡢⡂⡈⡊⡪⠚⡺⠚⡺⡺⣻⣿⣿⣿⣿⡿⡂⠂
+⠀⠀⠀⠀⠀⠀⠀⠊⠊⠊⠊⠋⠊⠊⠀⡀⡠⡢⣪⡢⡀⡀⣺⣿⣾⣿⣿⣿⣾⣿⣿⣻⣾⡺⠊⠊⡀⠀⣢⣪⣪⡪⡢⡢⡢⡂⣢⡂⡢⡪⣢⡊⡂⠂⡢⡢⡢⣪⣺⣾⣪⣺⣾⡂⡀⡺⡂⠀⡠⡂⡀⠀⡀⠂⡀⠀⡀⡀⡂⠂⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠊⠊
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⡪⣪⡺⣪⣺⣶⣺⣾⣻⣿⣿⣿⣿⣿⣿⡿⡋⠂⠀⠀⠀⠀⣺⣾⣻⣾⣪⣪⣺⣢⣺⣮⣪⣢⣺⣪⡢⡂⡢⣲⣪⣪⣺⣾⣻⣾⣺⣿⡂⡠⡺⡢⠂⠀⠀⠀⠂⡀⠀⠂⠂⠀⠂⡀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡠⡺⣪⣺⣾⣻⣾⣿⣿⣾⣿⣿⣾⣿⡾⠊⠀⠀⠀⠀⠀⠀⡠⡺⣪⣻⣾⣻⣾⣾⣺⣻⣾⣿⣾⣾⣺⡂⠀⣺⡪⣺⣪⣺⣺⣻⣮⣺⣿⣾⡢⡊⡀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣪⡺⣺⣺⣾⣿⣿⣿⣿⣿⣿⡿⡋⠊⠀⠀⠀⠀⠀⠀⠀⡠⡢⠪⣾⣿⣫⣺⣾⣺⣾⣿⣿⣿⣾⡪⡂⠀⣠⡊⡢⡺⣺⣺⣺⣿⣾⣿⣾⣻⡢⡂⠀⠀⡀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⣺⣺⣾⣻⣿⣿⣿⣿⣿⡻⡋⠂⠀⠀⡀⠀⠀⠀⡀⠀⡀⡪⣢⣾⣿⣻⣺⣻⣿⣻⣿⣿⣿⣻⡪⠂⣠⡺⡪⠊⡀⠀⣪⣺⣾⣻⣿⣿⣿⣻⣮⡂⡀⠀⡀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣪⣾⣿⣾⣿⣿⣿⣿⡿⡋⠂⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣪⡊⣺⣾⣾⣻⣾⣿⣿⣿⣮⡺⡂⡠⣾⡊⠀⠀⠀⠂⡪⣺⣺⣻⣿⣿⣿⣾⣾⡪⡀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡠⣺⣿⣿⣿⣿⣾⡻⡊⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠺⣮⣿⣾⣾⣾⣿⣿⣿⡪⡂⡀⡺⣢⡀⡀⠀⠀⠀⡠⣺⣾⣿⣿⣿⣿⣿⣾⣺⡂⠀⡀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣢⣻⣿⣿⣿⡻⡂⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡨⣻⣾⣿⣿⣿⣾⣿⡢⣠⣢⡪⡪⠺⡂⠀⠀⠀⡀⠚⣺⣻⣿⣿⣿⣿⣾⣿⣦⡂
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡠⣪⡺⡪⡊⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⣺⣿⣿⣾⣻⣿⡋⡂⡊⡪⡢⡂⡀⡀⠂⡢⡀⡀⡀⡪⣻⣾⣿⣿⣿⣿⣿⣾⡂
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⡺⣺⡺⡂⠂⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠂⡢⡺⣺⣿⣾⣻⡪⡂⠀⠂⠀⠀⡊⠂⠀⠀⠀⠀⡀⡀⡀⠺⣺⣿⣿⣿⣿⣿⣿⡂⡀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⡺⣪⡊⡂⠀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠊⡊⠊⠀⠀⠀⠀⠀⠀⡀⠀⠀⠀⠀⠀⡀⠂⠀⠀⡊⠻⣻⣿⣿⣿⣿⡦⡀
+⠀⠀⠀⠀⠀⠀⠀⠀⡀⠀⣪⡺⡪⡂⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠺⣻⣿⣿⡂
+⠀⠀⠀⠀⠀⠀⠀⠀⡀⡪⣺⡪⡪⡂⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠊⡻⡛⡂
+⠀⠀⠀⠀⠀⠀⠀⠀⡠⡺⡪⡊⡂</pre></div>
+
+      <h2 id="s8">8. Command reference</h2>
+      <div class="table-wrap">
+      <table class="stars cmds">
+        <thead><tr><th>Command</th><th>What it does</th></tr></thead>
+        <tbody>
+        <tr><td><code>cd "/path/to/pecweb"</code></td><td>Go to the site folder. Use quotes if the path has spaces.</td></tr>
+        <tr><td><code>pwd</code></td><td>Print the folder you are in.</td></tr>
+        <tr><td><code>ls</code></td><td>List files (lowercase L).</td></tr>
+        <tr><td><code>git status</code></td><td>Show changed files and the branch. Add <code>-sb</code> for the short version.</td></tr>
+        <tr><td><code>git diff</code></td><td>Show line-by-line changes in files you have not staged. <code>q</code> leaves the viewer.</td></tr>
+        <tr><td><code>git diff &lt;file&gt;</code></td><td>Same, for one file.</td></tr>
+        <tr><td><code>git log --oneline -10</code></td><td>The last 10 commits, one line each.</td></tr>
+        <tr><td><code>git fetch origin</code></td><td>Download GitHub's latest without changing your files.</td></tr>
+        <tr><td><code>git pull</code></td><td>Fetch and merge GitHub's latest into your folder. Always do this first!</td></tr>
+        <tr><td><code>git add .</code></td><td>Stage every change for the next commit (space, then dot).</td></tr>
+        <tr><td><code>git add &lt;file&gt;</code></td><td>Stage one file.</td></tr>
+        <tr><td><code>git commit -m "note"</code></td><td>Save a snapshot of what is staged, with a short note.</td></tr>
+        <tr><td><code>git push</code></td><td>Upload your commits to GitHub; this triggers the deploy.</td></tr>
+        <tr><td><code>git restore &lt;file&gt;</code></td><td>Throw away your uncommitted edits to a file. No undo!</td></tr>
+        <tr><td><code>git restore --staged &lt;file&gt;</code></td><td>Unstage a file; keeps your edits.</td></tr>
+        <tr><td><code>git stash</code> / <code>git stash pop</code></td><td>Set your edits aside / bring them back.</td></tr>
+        <tr><td><code>git reset --hard origin/main</code></td><td>Make tracked files identical to GitHub. Destroys uncommitted edits.</td></tr>
+        <tr><td><code>git ls-files</code></td><td>List every tracked file.</td></tr>
+        <tr><td><code>git remote -v</code></td><td>Show which GitHub repo this folder is connected to.</td></tr>
+        <tr><td><code>git config --global --list</code></td><td>Show your saved Git settings.</td></tr>
+        <tr><td><code>git clone &lt;url&gt;</code></td><td>Copy the repo onto a new computer.</td></tr>
+        <tr><td><code>grep -rn "^&lt;&lt;&lt;&lt;&lt;&lt;&lt;" .</code></td><td>Find leftover merge-conflict markers (see <a href="#b3">B3</a>).</td></tr>
+        <tr><td><code>python3 scripts/build_log.py</code></td><td>Rebuild the log locally. You normally won't need this.</td></tr>
+        <tr><td><code>bash scripts/upload_media.sh</code></td><td>Sync the cloud bucket with what the site uses. <code>--plan</code> or <code>--dry-run</code> to only show it.</td></tr>
+        </tbody>
+      </table>
+      </div>
+
+      <h3>First-time setup on a computer</h3>
+      <pre class="code">git config --global user.name "your name"
+git config --global user.email "your-noreply-email"
+git config --global --add safe.directory "&lt;path to the folder&gt;"   # only for drives that do not record owners</pre>
+
+      <h2 id="s9">9. Troubleshooting</h2>
+      <p>Some common issues i've run into here n there and tips+remedies that have proved helpful:</p>
+      <div class="table-wrap">
+      <table class="stars">
+        <thead><tr><th>Symptom</th><th>Likely cause</th><th>Fix</th></tr></thead>
+        <tbody>
+        <tr><td><code>git pull</code> blocked: "local changes would be overwritten"</td><td>You have uncommitted edits to a file GitHub also changed</td><td>See <a href="#b3">B3</a>.</td></tr>
+        <tr><td><code>git push</code> rejected: "fetch first"</td><td>GitHub has a newer commit (often the bot's)</td><td><code>git pull</code>, then <code>git push</code>.</td></tr>
+        <tr><td>An editor opens during <code>git pull</code></td><td>Git wants a merge message</td><td>Save and close it.</td></tr>
+        <tr><td><code>&lt;&lt;&lt;&lt;&lt;&lt;&lt; HEAD</code> text on a page or in a file</td><td>Merge-conflict markers were committed or left</td><td><code>grep</code> check from the <a href="#s8">command list</a>; fix; commit.</td></tr>
+        <tr><td>Accents turn into <code>?</code> or odd symbols</td><td>A file saved in the wrong encoding</td><td><code>git restore &lt;file&gt;</code>, <code>git pull</code>; edit only in UTF-8 without BOM.</td></tr>
+        <tr><td>New note does not appear</td><td>Wrong file name, empty note, or committed to another branch</td><td>Check the name (<code>YYYY-MM-DD-slug.txt</code>), commit to <code>main</code>, read the build step in Actions.</td></tr>
+        <tr><td>Yellow warning "Skipped '...': name must look like..."</td><td>A file in <code>log-entries/</code> is not a dated note (for example <code>.gitkeep.txt</code>)</td><td>Rename it, delete it, or ignore the warning.</td></tr>
+        <tr><td>Red X on "Build log" but the site deployed</td><td>The build script failed; the deploy continues by design</td><td>Open the run, read the error under Annotations.</td></tr>
+        <tr><td>Red X on "Deploy to Neocities"</td><td>Secret missing or mistyped, or Neocities is down</td><td>Check the run log; re-run with "Run workflow".</td></tr>
+        <tr><td>Site looks unchanged after a push</td><td>Browser cache, or the run has not finished</td><td>Wait for the green check; private tab or Ctrl+Shift+R.</td></tr>
+        <tr><td>Footer date did not change on a page you edited</td><td>The script only changes the sitemap's date, and only when the log changes</td><td>Edit the footer date yourself.</td></tr>
+        <tr><td>Local folder says "behind N"</td><td>GitHub has commits you do not (phone edits, bot commits)</td><td><code>git pull</code>.</td></tr>
+        </tbody>
+      </table>
+      </div>
+
+      <h2 id="rules">Rules of thumb <span class="kao">ദ്ദി(˵ •̀ ᴗ - ˵ ) ✧</span></h2>
+      <ul class="stars">
+        <li><strong>GitHub <code>main</code> is the master copy.</strong> Neocities and GitHub Pages are outputs.</li>
+        <li><strong><code>git pull</code> before you edit,</strong> every session, and after any phone or GitHub edit.</li>
+        <li><strong>Never edit deployed files on Neocities.</strong></li>
+        <li><strong>Do not hand-edit between the LOG markers</strong> in <code>site/sitemap.html</code>. Edit notes in <code>log-entries/</code> instead.</li>
+        <li><strong>UTF-8 only, without BOM</strong> for every file.</li>
+        <li><strong>After a push, look at the Actions tab</strong> before assuming Neocities has updated.⚞^. .^⚟</li>
+        <li><strong>⤷ The repo is public.</strong> Anything committed, including notes, can be read by anyone. Keep drafts outside the repo until you want them live゛ˎˊ˗</li>
+      </ul>
+
+      <div class="warn">
+        <p><strong>!+ IMPORTANT +!</strong></p>
+        <p>Never put tokens, passwords, or sensitive documents in your main branch!!!!<br>
+        The Neocities key should live only in GitHub's encrypted secrets.</p>
+      </div>
+
+      <p class="divider" aria-hidden="true">♬ ｡･:*:･ﾟ✧･ﾟ:*:･｡ ♬ ｡･:*:･ﾟ✧･ﾟ:*:･｡ ♬</p>
+
+      <h2 id="end">PURASINTONIA++𝄞⨾ Prata+Cera… 978..★⋆𝄞⋆♡☆*:·ﾟ</h2>
+
+      <div class="art" aria-hidden="true"><pre>                              JLJHFH
+                            OONLJJJJH
+                            ONLLJLJJJHH                                            JJ
+                           QLJLLLNNLLLJHF                                       JOONJH
+                          JNLLLNNONNNNLLLH        LNLOJ LNOJH               FNOQQQLLHHF
+                          NNNNNNNOOONLLLLJF H LFJNNLJNJNNNBD              HNNNOOOLLJHHF
+                         JONNNLNNNONNNNHHNNOOLLJNLJLNJLFJFNFJL           NONNNNNNLLJHHF
+                          LQONNLNHFFLOONNLLJHLLHBHHHJJDHDLLHONJNQNDL    ONNNNNOONLJJJHF
+                           OSONLJFFLHLQNHNLHOHNJHJJJLLLLJHJJNHHFFNLJH  ONNNNNOQQNLJJJHH
+                            QQONFFFJLLNLFJHHJHDDADHFJHHLLJJHFFDJNHLNJJONNNOOOQOOLJJJHJJ
+                            FQQLFFFHLNHFJJHJFJDHDBFJHLHLHFJJHHHDFFLLOOOOOQQQSONLLJJJJJ
+                             JLLFFJLNLJJJHJHFJHFHDDLHLJJNJLHJLHDBJFNOOOOOOOONNNLJJJJL
+                             JLLLFHFLHHJHHFFFFFBFFFJHHJFJHFHHJLJFHHQNJOOOOOONNLLLLLN
+             FFJF           NFFOFDNFHFHHHHJLHLLJUUWWWULFJHFHHHHHDLHFQOQOOOONNNLLLNOH
+             HOOSQQNOL      ODFJLNNONFDHNHFFFDFJSWYWWOHHLJOLJFFFHLDFQLOOOONNNLLNNNF
+             JNOQSUUUSSQNN  NDHLONOHHLLLFFFJJDFFFHUWJHFDHHFHLQJDJOFHJLLQONNLLLLNN
+             JOOOOQUUUUSSOHFDHJJNNOLHLFJHJQLNDQLQFNUONJOOJJHFDHONLJNLLJQOLLLLNNL
+              NONQQQQQQSQQLFFHJFLFFLHFHLFHQUSHLJNHHQOOLHHQFJJHLJLJLFOLFOOLLLLNJ
+                NLOQSSQQQQNFFFJFLDFJHOLNHHQUSQQOLOLNJJONNNONNLNJHJOLOLLLLJLLNJ
+                 HNQQQQQQOOJFFHJJHLFHLLLNNNQSOLNLNOOOOOOOSONLLONJFJJNDLJLLNN             J
+  DHFD            JNLNNOQOOOHFHHHJJJJFFSOLHLOOJDFOSSQONLLLQNNNNNONLJHHJNNOL            OOONJL
+FLFJLLLJJHHFHF   JNNA LLLNOOOHFFFJFHNNOLSNHLFNLHJNQSQNFNLNNJLQQNNQNJHFJLJFHJHHHJJJNNNOOOSSQNQ
+JLLFJJLNNNNNLLLLLLLLJJJJJJJLJNNJDDHFHLNNNLLFFFNLNLHNLFJJONLNNLJFLJJHJJLNNNNNNNNOSQABBONNQSSQOO
+LONJJJLNONNNNNNNLLNLLLLLLJJJHHFFDJLFHLJJNHHLLHFJNNFDFJONHFDLHJFJDHHDHLNNNNNOOOONNNNNNQQQQOOO
+  JNLJLLLLNNOOONNNNNNNLLLLLLJJJLJHHHFJHFHJFHHJHHLJJHJJHHHFFJFHFHDHNLNNNNNOONNNNOONOOQSQONQN
+    LLJHJJJJNOOONNNNNNNLLLLLLLNOOONLHFFFFFFJJFHHJJFHFHJHHFDJHFDHHLSSSQQQSQNNNNOOOONNOLLQQ
+     HLNHHHHHHJJLLNLLLLLLLLLLNNOQSSOLFFDDFHFHFHHJLFHFFHHHJDFHFDHNSUUSQQOONOOOOOOOOQLNQN
+        DHFHHHHHHHJJJJJLLLNNNNOOQSUUQNFFFDFHFFFFHJFFFHJHFDFFJHJNQQOOOOJHFHHHJHHHJLNF
+            FHHJJLLLLLLJLNNNOOQQQOSUSQNLJFHHFHFHHJFHDNHHJJHFLNOQQQOOLJHHJJJJJJLLLLLLLJJFDD  DFFHJ
+                   BDFJLLNLNNOOOONOOQSQONLLLJLLHJLHLLJFHJHHNOQSSSSQQOLLJJLLLLLJLLLLLLJJLLJJLJJJJHH
+                      NNONLNLLLLLLNOQSSSSQOOOQOOOOOOONLNLNOSSSSSQOOONNNLJJJJJJLLJLJJJJJJJJJJJJLLLNN
+                    NOONOQQOQQOLLNNLOSSSQQOOQQQQQSSQQSQSSSQSQNLJJNJJJJJLJJJJJJJJJJJJJJJJJJFJOSSSSSN
+                  JNOOOONOOQOOOOQQNLHJJJHJNNNOOQQQSSSSSSSSSOJHHFFDFFFHHHHHHHHHHHJJJJHHHFFJOQQQQQOJ
+                  JLOOOOOOONOOQQQLHFJLJJJJHHJLLLLLJJJJNNNLLQQJHHLJDDLNFFFHFFFFFFFFFFFFFJNOOQQQOL
+                    HOOOOOQOQQQOJFFJLNOONLHHHJHHHHFFHHHJJJJOOONJHDDHLN     FHHJJHHHHHHD
+                       NOONNNNLFFFFJNSUSQQOLLHHFFHHFDJONLLJJJJHHJONLL
+                          LNNNNNLFHNSUUUSQQONNFFHHHF  FJNNLLONNQOOONL
+                                  HNSSSSSSQONNFFFFD     HLLNLLLNNOONND
+                                  HHNOQQQQNLLLJHFB        JJNNLLLNNLJ
+                                   HJLLLLJF                 HJJJJOOJ</pre></div>
+
+      <div class="art" aria-hidden="true"><pre>★
+                          @@@@@@@@@@@@@@@@@@@
+                    @@@@@                     @@@@@
+                 @@@@       ----------------      @@@@
+              @@@      -------------------------      @@@
+            @@@    ---------------------------------    @@@
+          @@@    -----------------              ------    @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+        @@@    --------------                        ---                                                                                                                    @@@@@@@
+       @@    ------------                                -                                                                                                                         @@@
+     @@    ------------                                                                                                                                                               @@
+    @@    -----------           @@@@@@@@@@@@@@@@@@                                                                                                                                      @@
+   @@   -----------          @@@@@@@@@@@@@@@@@@@@@@@@          @@ @@@@@ @@@@@ @@@@@ @@@@@  @@ @@  @@@@@@                                                                                 @@@
+  @@   -----------         @@@@@@@@@@@@@@@@@@@@@@@@@@@@        @@@@@@@@@@@@@@  @@@@  @@@@  @@ @@  @@  @@                                                                                   @@
+  @@  -----------        @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@      @@   @@@ @@ @@@@@ @@@@@ @@@@@  @@  @@@@@@   @@@@@@                                                                           @@
+ @@   ----------        @@@@@@@@@@@            @@@@@@@@@@@                                               @@@@ @@@@                                                                          @@@
+@@@  ----------         @@@@@@@@@                @@@@@@@@@@                                                                                                                                  @@
+@@   ----------        @@@@@@@@@                  @@@@@@@@@    @@@@@@@@@@@@@@        @@@@@@@@@@@           @@@@@         @@@@@      @@@@    @@@@@     @@@@@@@@@@@        @@@@@@@@@@@          @
+@    ---------        @@@@@@@@@                    @@@@@@@@@   @@@@@@@@@@@@@@@     @@@@@@@@@@@@@@@        @@@@@@@        @@@@@@     @@@@    @@@@@   @@@@@@@@@@@@@@     @@@@@@@@@@@@@@@        @
+@   ----------        @@@@@@@@@                    @@@@@@@@@   @@@@@      @@@@@   @@@@@       @@@@@      @@@@@@@@@       @@@@@@@    @@@@    @@@@@  @@@@@      @@@@@   @@@@@       @@@@@       @
+@   ----------        @@@@@@@@@                    @@@@@@@@@   @@@@@      @@@@@   @@@@                   @@@@ @@@@@      @@@@@@@@   @@@@    @@@@@  @@@@              @@@@@         @@@@@      @
+@   ----------        @@@@@@@@@                    @@@@@@@@@   @@@@@@@@@@@@@@@   @@@@@                  @@@@@ @@@@@      @@@@@@@@@  @@@@    @@@@@  @@@@              @@@@@         @@@@@      @
+@    ---------        @@@@@@@@@                    @@@@@@@@@   @@@@@@@@@@@@@     @@@@@     @@@@@@@@    @@@@@   @@@@@     @@@@ @@@@@@@@@@    @@@@@  @@@@              @@@@@         @@@@@      @
+@    ---------        @@@@@@@@@                    @@@@@@@@@   @@@@@  @@@@@@      @@@@     @@@@@@@@    @@@@@@@@@@@@@@    @@@@   @@@@@@@@    @@@@@  @@@@        @@@   @@@@@         @@@@@      @
+@@    ---------       @@@@@@@@@                    @@@@@@@@@   @@@@@    @@@@@@    @@@@@        @@@@   @@@@@@@@@@@@@@@@   @@@@    @@@@@@@    @@@@@  @@@@@      @@@@@   @@@@@       @@@@@       @
+@@@   ---------        @@@@@@@@@                  @@@@@@@@@    @@@@@     @@@@@@    @@@@@@@ @@@@@@@@  @@@@@       @@@@@   @@@@     @@@@@@    @@@@@   @@@@@@@@@@@@@@     @@@@@@@ @@@@@@@        @
+ @@    ---------       @@@@@@@@@@                @@@@@@@@@@    @@@@@      @@@@@@     @@@@@@@@@@@@@   @@@@         @@@@@  @@@@      @@@@@    @@@@@     @@@@@@@@@@@        @@@@@@@@@@@@         @
+  @@    ---------       @@@@@@@@@@@            @@@@@@@@@@@                                                                                                                                    @
+  @@     ---------       @@@@@@@@@@@@@      @@@@@@@@@@@                                                                                                                                       @
+   @@     ---------       @@@@@@@@@@@@@@@@@@@@@      ---------------------------                                                                                                              @
+    @@      ---------       @@@@@@@@@@@@@@     ---------------------------------------                                    @@@@@@@@@@  @@@@@@@@@@      @@@@     @@@@@@@@  @@@@ @@@@            @
+     @@       ---------        @@@@@@@    -------------------------------------------------                               @@@@   @@@@ @@@@   @@@@    @@@@@    @@@@  @@@@ @@@@ @@@@            @
+       @@       ---------              --------------------------------------------------------                           @@@@  @@@@  @@@@   @@@@   @@@@@@@    @@@@@     @@@@ @@@@            @
+        @@        ----------        ----------------                    ---------------------------                       @@@@@@@@@@  @@@@@@@@@@   @@@@  @@@    @@@@@@@@ @@@@ @@@@            @
+          @@         -------     -----------          ---------------          ------------------------         --        @@@@    @@@ @@@@ @@@@    @@@@@@@@@@ @@@    @@@@@@@@ @@@@            @
+            @@@          -    -------         -------------------------------       ----------------------------          @@@@@@@@@@@ @@@@   @@@@ @@@     @@@ @@@@@@@@@@ @@@@ @@@@@@@@@       @
+              @@@           ---          -----------------------------------------:    ------------------------           @@@@@@@@@@  @@@@    @@@@@@@     @@@@ @@@@@@@@  @@@@ @@@@@@@@@@      @
+               @@        ------     ---------------------------------------------------   --------------------                                                                               @@
+             @@        --------------------------------------------------------------------------------------                                                                               @@
+           @@@       -----      ---------------------------------------------------------------------------                                                                              @@@@
+          @@       ----           -----------------------------------------------------------------------      @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+         @@       ---      @@@       ------------------------------------------------------------------       @@
+          @@      --     @@@  @@        ------------------------------------------------------------        @@
+           @@           @@     @@@         ------------------------------------------------------         @@
+            @@@       @@         @@@@         ------------------------------------------------         @@@
+              @@@@@@@@              @@@@           --------------------------------------           @@@@
+                                       @@@@             ---------------------------              @@@@
+                                           @@@@@                                            @@@@@
+                                                @@@@@@@                              @@@@@@@
+                                                        @@@@@@@@@@@@@@@@@@@@@@@@@@@@
+★</pre></div>
+
+     </div>
+    </article>
+
+    <div class="panel-foot">
+     <a href="wiki.html">[↩] WIKI</a>
+     <span>[log.] // read me 𑣲𝄞</span>
+    </div>
+   </section>
+
+  </main>
+
+    <footer class="site-footer">
+      <p class="footer-meta">~ <span lang="en">Last updated</span><span lang="pt-BR">Última atualização</span> 30.11.2026 ~</p>
+      <p class="footer-brand">𝄞⨾ Prata+Cera… 978..★⋆𝄞⋆♡☆*:·ﾟ</p>
+    </footer>
+</body>
+
+
+</html>

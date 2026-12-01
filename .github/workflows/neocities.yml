@@ -33,7 +33,7 @@ jobs:
       # why the deploy below happens in this same run.
       - name: Commit rebuilt files
         run: |
-          git add -A -- '*.html' js/lang-pt.js
+          git add -A -- '*.html'
           if git diff --cached --quiet; then
             echo "Nothing to commit."
           else
@@ -46,12 +46,16 @@ jobs:
 
       - name: Collect site files
         run: |
-          mkdir -p dist/css dist/js
-          cp index.html sitemap.html wiki.html README.html dist/
+          # dist/ mirrors the repo layout, so live URLs match the folders
+          # (e.g. /site/wiki.html, /site/sonoro/pixote.html).
+          # media/images and media/favicons are not deployed: pages load them
+          # from the Infomaniak bucket (scripts/upload_media.sh puts them there).
+          mkdir -p dist/css dist/scripts dist/media
+          cp index.html dist/
+          cp -r site dist/
           cp css/style.css dist/css/
-          cp js/site.js js/hit.js js/lang-pt.js dist/js/
-          cp -r sonoro dist/
-          cp -r masks dist/
+          cp scripts/site.js scripts/hit.js dist/scripts/
+          cp -r media/masks dist/media/
           if [ -f robots.txt ]; then cp robots.txt dist/; fi
 
       - name: Deploy to Neocities

@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
 """Prata + Cera - rebuild the site log from log-entries/*.md
 
-What it does (see "Automated notes flow" guide):
+What it does (see README.md):
   1. Reads every .md / .txt note in log-entries/, newest first.
-  2. Rewrites everything between <!-- LOG:START --> / <!-- LOG:END --> in sitemap.html.
-  3. Rewrites everything between /* LOG:START */ / /* LOG:END */ in js/lang-pt.js.
-  4. If (and only if) the log changed, sets the footer date on every page to today
-     (Belo Horizonte time, DD.MM.YYYY).
-  5. Leaves everything outside the markers untouched.
+  2. Rewrites everything between <!-- LOG:START --> / <!-- LOG:END --> in sitemap.html,
+     with the English and Portuguese text side by side (<p lang="en"> / <p lang="pt-BR">);
+     css/style.css shows only the language the visitor picked.
+  3. If (and only if) the log changed, sets the footer date on sitemap.html to today
+     (Belo Horizonte time, DD.MM.YYYY). Other pages keep their own dates.
+  4. Leaves everything outside the markers untouched.
 
 Running it twice in a row changes nothing the second time, so it is safe to run on
 every deploy.
@@ -43,17 +44,14 @@ from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent.parent
 NOTES_DIR = ROOT / "log-entries"
-SITEMAP = ROOT / "sitemap.html"
-LANG_PT = ROOT / "js" / "lang-pt.js"
+SITEMAP = ROOT / "site" / "sitemap.html"
 TIMEZONE = "America/Sao_Paulo"   # Belo Horizonte (MG) follows Brasilia time
 
 HTML_START, HTML_END = "<!-- LOG:START -->", "<!-- LOG:END -->"
-JS_START, JS_END = "/* LOG:START */", "/* LOG:END */"
 
 NAME_RE = re.compile(r"^(\d{4})-(\d{2})-(\d{2})-(.+)\.(?:md|txt)$", re.I)
 LINK_RE = re.compile(r'\[([^\]\n]+)\]\(([^)\s"]+)\)')
-FOOTER_RE = re.compile(r"(Last updated</span> )\d{2}\.\d{2}\.\d{4}( ~)")
-SKIP_DIRS = {".git", "dist", "node_modules", "log-entries", "_notes"}
+FOOTER_RE = re.compile(r'(class="footer-meta">.*?</span> )\d{2}\.\d{2}\.\d{4}( ~)')
 
 
 def warn(msg, path=None):
@@ -140,35 +138,28 @@ def load_notes():
 
 
 # ---------- rendering ----------
+def both(cls, en, pt, pad):
+    """One line per language when there is a Portuguese version, else one shared line."""
+    c = f' class="{cls}"' if cls else ""
+    if pt is None:
+        return [f"{pad}<p{c}>{en}</p>"]
+    return [f'{pad}<p{c} lang="en">{en}</p>', f'{pad}<p{c} lang="pt-BR">{pt}</p>']
+
+
 def render_html(notes):
-    out = []
+    out, pad = [], "          "
     for n in notes:
         title, paras = n["en"]
-        out.append(f'          <div class="update-item" data-date="{n["date"].isoformat()}">')
-        out.append(f'            <span class="updates-date">[{n["date"]:%d.%m.%Y}]</span>')
-        out.append(f'            <p class="update-text" data-i18n="{n["key"]}-t"><strong>{title}</strong></p>')
-        for i, p in enumerate(paras, 1):
-            out.append(f'            <p class="update-text" data-i18n="{n["key"]}-{i}">{p}</p>')
-        out.append("          </div>")
+        pt_title, pt_paras = n["pt"] if n["pt"] else (None, [])
+        out.append(f'        <article class="entry" data-date="{n["date"].isoformat()}">')
+        out.append(f'          <div class="entry-head"><span class="entry-date">[{n["date"]:%d.%m.%Y}]</span></div>')
+        out += both("", f"<strong>{title}</strong>",
+                    f"<strong>{pt_title}</strong>" if pt_title is not None else None, pad)
+        for i, p in enumerate(paras):
+            out += both("indent", p, pt_paras[i] if i < len(pt_paras) else None, pad)
+        out.append("        </article>")
         out.append("")
     return "\n".join(out).rstrip("\n")
-
-
-def js_str(s):
-    """Safe contents for a backtick template literal."""
-    return s.replace("\\", "\\\\").replace("`", "\\`").replace("${", "\\${")
-
-
-def render_js(notes):
-    out = []
-    for n in notes:
-        if not n["pt"]:
-            continue
-        title, paras = n["pt"]
-        out.append(f"  '{n['key']}-t': `<strong>{js_str(title)}</strong>`,")
-        for i, p in enumerate(paras, 1):
-            out.append(f"  '{n['key']}-{i}': `{js_str(p)}`,")
-    return "\n".join(out)
 
 
 def replace_between(text, start, end, body, label):
@@ -195,7 +186,6 @@ def main():
     pending = []
     for path, start, end, body in (
         (SITEMAP, HTML_START, HTML_END, render_html(notes)),
-        (LANG_PT, JS_START, JS_END, render_js(notes)),
     ):
         if not path.exists():
             fail(f"{path.relative_to(ROOT)} not found")
@@ -203,7 +193,7 @@ def main():
         new = replace_between(old, start, end, body, str(path.relative_to(ROOT)))
         if new != old:
             pending.append((path, new, eol))
-    for path, new, eol in pending:      # only reached if BOTH files passed
+    for path, new, eol in pending:
         write(path, new, eol)
     changed = bool(pending)
 
@@ -211,19 +201,16 @@ def main():
         print(f"Log already up to date ({len(notes)} entries). Nothing written.")
         return
 
+    # Only the sitemap shows the log, so only its footer date changes.
+    # Every other page keeps the date of its own last edit.
     stamp = f"{today:%d.%m.%Y}"
-    pages = 0
-    for page in sorted(ROOT.rglob("*.html")):
-        if SKIP_DIRS & set(page.relative_to(ROOT).parts):
-            continue
-        old, eol = read(page)
-        new, n = FOOTER_RE.subn(rf"\g<1>{stamp}\g<2>", old)
-        if n and new != old:
-            write(page, new, eol)
-            pages += 1
-        elif not n:
-            warn(f"No 'Last updated' footer found in {page.relative_to(ROOT)}", page)
-    print(f"Log rebuilt: {len(notes)} entries. Footer date {stamp} set on {pages} page(s).")
+    old, eol = read(SITEMAP)
+    new, n = FOOTER_RE.subn(rf"\g<1>{stamp}\g<2>", old)
+    if not n:
+        warn("No 'Last updated' footer found in sitemap.html", SITEMAP)
+    elif new != old:
+        write(SITEMAP, new, eol)
+    print(f"Log rebuilt: {len(notes)} entries. Sitemap footer date set to {stamp}.")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,20 @@
+~ &#169; NO RIGHTS RESERVED!&#8482; ~
+
+The entire site is now a [repo](https://github.com/sixaelsixaelsixael/prataecera) on [GitHub](https://sixaelsixaelsixael.github.io/prataecera/)!
+
+In celebration of open-sourcing, feel free to download any of the assets you come across on your travels.. Add them to your own site or simply save them for your admiration. Minus the wiki link, the sitemap should be fully functional, so take a look around..𝄞𝄢
+
+I've also started using [Git](https://git-scm.com/) commands to do a lot of the tedious work, so the [repo](https://github.com/sixaelsixaelsixael/prataecera) functions as an exact mirror of my [Neocities](https://neocities.org/site/prataecera). I plan on writing more about this [architecture](https://github.com/sixaelsixaelsixael/prataecera/blob/main/README.md) for folks who would be interested in similar uses. Of course none of this would have been possible without the extensive list of resources shared within this wonderful network. So it is in my due diligence I honor that with reciprocity.
+
+I've been thinking a lot about this digital age of information and how the landscape of sovereignty also traverses this space.. but more to come on that in the near future.. ~
+
+---pt---
+~ &#169; NENHUM DIREITO RESERVADO!&#8482; ~
+
+O site inteiro agora é um [repositório](https://github.com/sixaelsixaelsixael/prataecera) no [GitHub](https://sixaelsixaelsixael.github.io/prataecera/)!
+
+Em celebração ao código aberto, sinta-se à vontade para baixar qualquer um dos materiais que encontrar pelas suas andanças.. Adicione-os ao seu próprio site ou simplesmente guarde para a sua admiração. Tirando o link da wiki, o mapa do site deve estar totalmente funcional, então dê uma olhada por aí..𝄞𝄢
+
+Também comecei a usar comandos do [Git](https://git-scm.com/) para fazer boa parte do trabalho tedioso, então o [repositório](https://github.com/sixaelsixaelsixael/prataecera) funciona como um espelho exato do meu [Neocities](https://neocities.org/site/prataecera). Pretendo escrever mais sobre essa [arquitetura](https://github.com/sixaelsixaelsixael/prataecera/blob/main/README.md) para quem tiver interesse em usos parecidos. Claro que nada disso teria sido possível sem a extensa lista de recursos compartilhados nesta rede maravilhosa. Por isso, é meu dever honrar isso com reciprocidade.
+
+Tenho pensado muito nesta era digital da informação e em como a paisagem da soberania também atravessa este espaço.. mas mais sobre isso em breve.. ~
