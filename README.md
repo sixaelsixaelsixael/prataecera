@@ -1,20 +1,27 @@
-<!-- This file mirrors site/wiki/README.html (the published sheet). Edit both together so they stay the same. -->
+![Home](https://s3.pub2.infomaniak.cloud/object/v1/AUTH_b5666b81a83f47b18640be9b02448960/PRATA%20E%20CERA%20-%20ARQUIVO%20DE%20WEB%20UI/WEBP_FONTE/morokuia_rama_web.webp) 
 
-# ꒰১WORKFLOW REFERENCE໒꒱ - “READ ME!”
+# ꒰১"WORKFLOW REFERENCE"໒꒱ - “READ ME!”
+read me (˶ᵕ ᵕ˶)♡leia-me (˶ᵕ ᵕ˶)♡
 
-\~★ written 19.10.2026 ★\~ current flow as of last commit ✦ ݁˖
+\~★ written 19.10.2026 mostly with [markdowneditor](https://markdowntohtml.com) ★~
 
-[+uma versão em português está em desenvolvimento também!]
+current flow as of last commit ✦ ݁˖
 
-# \~(˶ᵕ ᵕ˶)♡\~
+\[+uma versão em português está em desenvolvimento também!]
+
+# \~(˶ᵕ ᵕ˶)♡~
+
+~ !+ the purpose of this page +! ~
+
+is to outline the workflow / architecture / + philosophy behind our cozy domain. yes there is some light technical wording ahead if you are interested in that sort of thing..
 
 ♬ ｡･:\*:･ﾟ✧･ﾟ:\*:･｡ ♬ ｡･:\*:･ﾟ✧･ﾟ:\*:･｡ ♬
 
-Prata + Cera is a memory archive kept in the open: sound+visuals, notes, some odds+ends.. Started in September of 2026, the domain is built mostly in logs \~ Things get added, dated and left in place. In theory, the site grows synonymously with self as a developing record of where we've been and what we've learned along the way.
+[Prata + Cera](https://prataecera.com) is the digital materialization of a memory archive kept in the open: sound+visuals, notes, some odds+ends.. Started in September of 2026, the domain is built mostly in logs ~ Things get added, dated and left in place. In theory, the site grows synonymously with self as a developing record of where we've been and what we've learned along the way.
 
-The domain is comprised of hand-written html + css with very minor javascript.. and it can be run barebones as well for those who choose. There are no frameworks, no trackers, no analytics.. we don't run adds.. we don't use traffic automation and we do not engage in the modern transactional ecosystem of internet consumption. There are no paywall infrastructures built into this site; every file lives in a public repository, and the assets are free to use at your leisure \~ "no rights reserved".
+The domain is comprised of hand-written (mostly copypasta from long list of resources/inspo websites) html + css with very minor javascript.. and it can be run barebones as well for those who choose. There are no frameworks, no trackers, no analytics.. we don't run adds.. we don't use traffic automation and we do not engage in the modern transactional ecosystem of internet consumption. There are no paywall infrastructures built into this site; every file lives in a [public repository](https://github.com/sixaelsixaelsixael/prataecera), and the [assets](https://github.com/sixaelsixaelsixael/prataecera/tree/main/media) are free to use at your leisure ~ "no rights reserved".
 
-We encourage the organic nature of experimental learning.. nothing here is meant to be force fed.. \~ explore at your own pace + see what you find ⋆.☽˚\~
+We encourage the organic nature of experimental learning.. nothing here is meant to be force fed.. ~ explore at your own pace + see what you find ⋆.☽˚~
 
 ♬ ｡･:\*:･ﾟ✧･ﾟ:\*:･｡ ♬ ｡･:\*:･ﾟ✧･ﾟ:\*:･｡ ♬
 
@@ -76,112 +83,135 @@ We encourage the organic nature of experimental learning.. nothing here is meant
 
 ♬ ｡･:\*:･ﾟ✧･ﾟ:\*:･｡ ♬ ｡･:\*:･ﾟ✧･ﾟ:\*:･｡ ♬
 
-This sheet explains:
-
-- how the [repo](https://github.com/sixaelsixaelsixael/prataecera), [GitHub Pages](https://sixaelsixaelsixael.github.io/prataecera/), [Neocities](https://neocities.org/site/prataecera) & the local `pecweb` folder fit together,
-- what each script does,
-- what to do for each way of making a change,
-- basic troubleshooting + git commands.
-
-If u want to jump straight in: sections [★ 4 + 5 ★](#s4) cover the 2 main routes we use⋆.☽˚\~ and sections [★ 8 + 9 ★](#s8) cover first time set up, frequently used commands and troubleshooting tips/remedies.
-
-- **1** [Architecture](#s1)
-- **2** [The pieces](#s2)
-- **3** [Which route do I use?](#s3)
-- **4** [Route A - commit directly on GitHub](#s4) ★
-- **5** [Route B - commit from Git Bash](#s5) ★
-- **6** [Route C - edit directly on Neocities](#s6)
-- **7** [Bring your local folder in line with GitHub](#s7)
-- **8** [Command reference](#s8) ★
-- **9** [Troubleshooting](#s9) ★
-- **\~** [Rules of thumb](#rules)
+If u want to jump straight in: sections [★ 4 + 5 ★](#s4) cover the 2 main routes we use⋆.☽˚~ sections [★ 8 + 9 ★](#s8) cover first time set up, frequently used commands and troubleshooting tips/remedies.
 
 ♬ ｡･:\*:･ﾟ✧･ﾟ:\*:･｡ ♬ ｡･:\*:･ﾟ✧･ﾟ:\*:･｡ ♬
 
-<a id="s1"></a>
-
 ## 1. Architecture
 
-The site lives on a physical external SSD where everything is written and edited manually by self. We run [Git](https://git-scm.com/) commands to "add, push, pull, commit" changes among a few others. The [GitHub repository](https://github.com/sixaelsixaelsixael/prataecera) serves as the open sourced mirror of the local files. Every change "pushed" to the repository is published twice - once to [Neocities](https://neocities.org/site/prataecera) (prataecera.com) and another to [GitHub Pages](https://sixaelsixaelsixael.github.io/prataecera/) (sixaelsixaelsixael.github.io/prataecera). This is done by a small workflow script (this same script also builds our lognotes from plain txt/md files.)
+The site lives on a physical external SSD where everything is written and edited manually by self. We use [Git commands](https://git-scm.com/cheat-sheet) to "[add](https://git-scm.com/docs/git-add), [push](https://git-scm.com/docs/git-push), [pull](https://git-scm.com/docs/git-pull), [commit](https://git-scm.com/docs/git-commit)" changes among a few others. The [GitHub repository](https://github.com/sixaelsixaelsixael/prataecera) serves as the open sourced mirror of the local files. Every change "pushed" to the repository is published twice - once to [Neocities](https://neocities.org/site/prataecera) (prataecera.com) and another to [GitHub Pages](https://sixaelsixaelsixael.github.io/prataecera/) (sixaelsixaelsixael.github.io/prataecera). This is done by a small [GitHub Actions](https://docs.github.com/en/actions/get-started/understand-github-actions) "workflow" (this same [workflow](https://github.com/sixaelsixaelsixael/prataecera/blob/main/.github/workflows/neocities.yml) also builds our ["log-entries"](https://www.infomaniak.com/en/hosting/public-cloud) from plain txt/md files.)
 
-All of our site media files live in a separate cloud storage bucket (via [Infomaniak](https://www.infomaniak.com/en/hosting/public-cloud)) and are individually hyper-linked by address. *This will eventually become a sovereign self hosted cloud server running in my room.. alongside the self hosted server that runs the entire site \~ still a WIP.*Every page on the site is written with both languages (en+pt) side by side, using a navigation bar button to pick which is active.
+All of our site media files live in a public cloud storage bucket (via [Infomaniak](https://www.infomaniak.com/en/hosting/public-cloud)) and are individually hyper-linked by address. *This will eventually become a sovereign self hosted cloud server running in my room.. alongside the self hosted server that runs the entire site ~ still a WIP.* Every page on the site is written with both languages (en+pt) side by side, using a navigation bar button to pick which is active.
 
 The rest of this sheet explains all of the moving pieces and how to work/replicate them for your own site if you chose to do so.
 
+\* here's a workflow/architecture map of all the parts! - made with [asciiflow](https://asciiflow.com/)
+
 ```
-  phone / browser                      +-----------------------------+
-  (edit on github.com)  ------------>  |   GITHUB repo  (branch main)|  <---- git push ----  local pecweb
-                                       |   the master copy           |
-                                       |                             |  ----- git pull --->  (Git Bash)
-                                       +--------+-------------+------+
-                                                |             |
-                              (automatic)       |             |  (on every push to main)
-                                                v             v
-                                        GitHub Pages     GitHub Action
-                                        github.io        neocities.yml
-                                        mirror                |
-                                                              |  1. build the log (scripts/build_log.py)
-                                                              |  2. bot commits the rebuilt files back to main
-                                                              |  3. copy site files into dist/
-                                                              |  4. upload dist/ to Neocities
-                                                              v
-                                                        Neocities  ->  your domain
-
-++++++ cloud bucket (images + audio): pages link to it by address. images also live in the repo (media/); audio is cloud only.+++++++++
+                 ┌────────────────────────┐          +++++++++++++++++++++
+                 │  ~ i make              │          *                   *
+                 │  edits on my phone     │          *   {cloud bucket}  *
+                 │{GitHub app/in browser} │          *                   *
+                 │ ┌─────────────────────┐│          *  stores/hosts our *
+                 │ │****directly*********││          *   website media   *
+                 │ │**in the repository**││          *                   *
+                 └────────────────────┬───┘          +++++++++++++++++++++
+                                      │
+                                      │
+     ┌──────────────┐    ┌────────────▼────┐  "git push"  ┌──────────────┐
+     │ Github Pages ◄────┼ GitHub repo     │◄─────────────┼ ~ i make     │
+     │ github.io    │    │  (branch main)  │────────────►─┤  local edits │
+     │ mirror       │    └──────▲─────┬────┘  "git pull"  │ ""../pecweb" │
+     └──────────────┘           │     │                   └──────────────┘
++ ─────────────────────────────►+     │
+▲      ┌──────────────────────────────▼───────────────────────────────┐
+│      │            GitHub Action                                     │
+│      │            neocities.yml    (on every git push)              │
+│      │                                                              │
+│      │ 1. our "build_log.py" script runs                            │
++ ◄────┼─2. Github bot commits the rebuilt files back to "branch main"│
+       │ 3. site files are copied into our "dist/" folder             │
+       │ 4. "dist/" uploads to Neocities                              │
+       └──────────────────────────────┬───────────────────────────────┘
+                                      │
+                         ┌────────────▼────────────┐
+                         │     {~Neocities~}       │
+                         │                         │
+                         │       What *you*        │
+                         │         as the          │
+                         │   *viewer on the site*  │
+                         │  see/interact with      │
+                         └─────────────────────────┘
 ```
 
-> All arrows point one way. The only arrow that flows to the repo is the bot's commit in step 2, that pushes to the [GitHub repo](https://github.com/sixaelsixaelsixael/prataecera) (`main` branch) from ur local directory, and not *into* the local directory (see [section 4](#s4)).
-
-<a id="s2"></a>
+\** note: The only arrow that flows back into the repo is the GITHUB bot's commit in step 2 of our GitHub Action, that pushes *to* the [GitHub repo](https://github.com/sixaelsixaelsixael/prataecera) (`branch main`) *from* our local directory (see [section 4](#s4)).
 
 ## 2. The pieces
 
-| Piece | Runs where | Starts when | What it does |
-|---|---|---|---|
-| Git + Git Bash | your PC | you type a command | Keeps track of every change, sends it up to GitHub and pulls it back down. |
-| GitHub repo | github.com | - | Holds every file + the whole history. |
-| GitHub Pages | GitHub | `main` changes | Publishes the repo's top folder at the github.io address, all on its own. |
-| Workflow `.github/workflows/neocities.yml` | GitHub's servers | any push to `main`, or the "Run workflow" button | Builds the log, commits it back, ships the site to Neocities. |
-| `scripts/build_log.py` | inside the workflow (Python 3) | step 1 of the workflow | Turns the notes in `log-entries/` into the log. |
-| `scripts/site.js` | the visitor's browser | page load | The theme + language buttons. Not part of any pipeline, it just runs in the browser. |
+| Piece                                                                                                                              | Runs where?                     | Starts when?                                     | What does it do?                                                                                                                                                                         |
+|------------------------------------------------------------------------------------------------------------------------------------|---------------------------------|--------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ../pecweb                                                                                                                          | locally                         | \-                                               | Serves as the source ~ lives on an external SSD!                                                                                                                                         |
+| [Git,](https://git-scm.com/cheat-sheet) [Git Bash](https://git-scm.com/)                                                           | locally                         | you enter a command                              | packs+sends/fetches our files to/from GitHub and our local /pecweb folder                                                                                                                |
+| [GitHub repo](https://github.com/sixaelsixaelsixael/prataecera)                                                                    | Github                          | \-                                               | Hosts our open sourced website files + tracks it's history.                                                                                                                              |
+| [Github Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site#creating-your-site) | GitHub                          | \-                                               | Publishes the repo to our github.io [address](https://sixaelsixaelsixael.github.io/prataecera/), "mirrors" our neocities.                                                                |
+| [Neocities](https://neocities.org/about)                                                                                           | Neocities' servers              | \-                                               | Our choice web hosting platform                                                                                                                                                          |
+| `neocities.yml`                                                                                                                    | GitHub's servers                | any push to `main`, or the "Run workflow" button | Builds the ["log-entries"](https://github.com/sixaelsixaelsixael/prataecera/tree/main/log-entries), commits changed files to repo, deploys changes to Neocities.                         |
+| `build_log.py`                                                                                                                     | inside the workflow^ (Python 3) | Executes with .yml^                              | Turns our txt/md notes in `/log-entries` into logs [*here*](https://prataecera.com/site/sitemap)                                                                                         |
+| `site.js`                                                                                                                          | in-browser                      | on page load                                     | *The only [JavaScript](https://en.wikipedia.org/wiki/JavaScript) part of the site:* handles our light/dark modes + language swap button mechanics. *(Not part of the website pipeline.)* |
 
-### What the workflow yml script does, step by step
+### What the neocites.yml GitHub Action does, step by step.
+
+\[Executed in sequence ~ \*\*\*steps 2 &amp; 3 only apply with changes to [/log-entries](https://github.com/sixaelsixaelsixael/prataecera/tree/main/log-entries)\*\*\*]
 
 1. **Checkout.** Grabs a copy of the [repo's](https://github.com/sixaelsixaelsixael/prataecera) files.
-2. **Build log** (`python3 scripts/build_log.py`, marked `continue-on-error`).
-    - Reads every `.md` / `.txt` note in `log-entries/`, newest first.
-    - Rewrites what sits between `<!-- LOG:START -->` and `<!-- LOG:END -->` in `site/sitemap.html` (en + pt side by side).
-    - Bumps the sitemap's "Last updated" footer to today (Belo Horizonte time), **but only if the log actually changed.** Every other page keeps its own date.
-    - Running it twice is harmless, the second run just changes nothing.
-    - If it breaks, you'll see the error in red under Annotations, but the site still deploys.
-3. **Commit rebuilt files.** If the log changed, the bot commits the `*.html` files as `github-actions[bot]` (message: `Rebuild log from log-entries [skip ci]`), does a `git pull --rebase` and pushes to `main`. That commit doesn't kick off another run, which is why the deploy happens in this same one.
-4. **Collect site files** - here is where we list all the files/folders we want the script to deploy. They get copied into a temporary `dist/` folder, same layout as the repo: `index.html`, `site/` (every other page, including `site/sonoro/` and `site/wiki/`), `css/style.css`, `scripts/site.js`, and `robots.txt` if it exists.
-5. **Deploy to [Neocities](https://neocities.org/site/prataecera)** using the `NEOCITIES_API_TOKEN` secret stored on GitHub, with `cleanup: false` (so it never deletes anything on Neocities).
+2. **Build log.** (`python3 /scripts/build_log.py`, marked `continue-on-error`).
+   
+   - Reads every `.txt`/`.md` notes in `/log-entries`, newest ones first.
+   - Rewrites what sits between `<!-- LOG:START -->` and `<!-- LOG:END -->` in `/site/sitemap.html` (en + pt side by side).
+   - Updates sitemap's "Last updated" footer date *(Belo Horizonte time).* Every other page's footer remains unchanged.
+   - Running it again is harmless, nothing changes if nothing changes ;)
+   - If the script fails, you'll see the error in red under Annotations, but the site still deploys.
+3. **Commit rebuilt files.**`github-actions[bot]` commits the `sitemap.html` file with *(message:`Rebuild log from log-entries [skip ci]`)*, does a `git pull --rebase` and pushes to `"branch main"`.
+4. **Collect site files.** Here is where we list all the *files* + *folders/* we want the script to deploy. They get copied into a temporary *`"dist/"`* folder, same layout as the repo: `index.html`, `site/` (every other page, including `site/sonoro/` and `site/wiki/`), `css/style.css`, `scripts/site.js`, and `robots.txt` if it exists.
+5. **Deploy to [Neocities](https://neocities.org/site/prataecera)** using the `NEOCITIES_API_TOKEN` secret stored on GitHub, with `cleanup set to false` (so it never deletes anything on Neocities).
 
-### What is not deployed to Neocities
+These files do not deploy to Neocities:
 
-`scripts/build_log.py`, `log-entries/`, `.github/`, `.gitignore`, `resources/`, `README.md`, and all of `media/` (the site uses the cloud hosted source).
+```
+scripts/build_log.py, log-entries/,
+.github/, .gitignore, resources/,
+README.md, and all of media/ (the site uses the cloud hosted source).
+```
+
+### Our public cloud and the repo.
+
+The repository holds all of our [media](https://github.com/sixaelsixaelsixael/prataecera/tree/main/media) as an open sourced archive **+ all the media you see on the website is served through public cloud.** Audio files live exclusively in our [*`pixote/`*](https://s3.pub2.infomaniak.cloud/object/v1/AUTH_b5666b81a83f47b18640be9b02448960/pixote) cloud container, archived by year+format (`2026/MP3/`, `2026/AIFF/`, `2026/FLAC/`).
+
+- ├── [dir] **[PRATA E CERA - ARQUIVO DE WEB UI/](https://s3.pub2.infomaniak.cloud/object/v1/AUTH_b5666b81a83f47b18640be9b02448960/PRATA%20E%20CERA%20-%20ARQUIVO%20DE%20WEB%20UI)**
+  - │ ├── ☆ WEBP\_FONTE/
+  - │ └── ☆ FAVICONS/
+- ├── [dir] **[pixote/](https://s3.pub2.infomaniak.cloud/object/v1/AUTH_b5666b81a83f47b18640be9b02448960/pixote)**
+  - │ ├── ☆ 2026/
+    - │ │ ├── ☆ MP3/
+    - │ │ ├── ☆ AIFF/
+    - │ │ └── ☆ FLAC/
+  - │ └── ☆ 2025/
+- ├── [dir] **[bábhel/](https://s3.pub2.infomaniak.cloud/object/v1/AUTH_b5666b81a83f47b18640be9b02448960/bábhel)**
+  - ├── ☆ artes\_visuais/
+  - ├── ☆ instalações/
+  - └── ☆ sonoros/
+
+**When adding new media to the site,** upload to the [*`/media`*](https://github.com/sixaelsixaelsixael/prataecera/tree/main/media) repo folder, then upload the file(s) to their *`respective`* public cloud container, hyperlink via URL, + commit the changes. That's pretty much it and if i want to remove media from the site, i just delete it from of the public cloud (+archive it in the repository if i want to keep it available).
 
 ### Writing in two languages
 
-Every page has both languages written side by side, right in the HTML:
+Every html page has both languages written side by side. Edit both languages together, in the same commit. There's no separate translation file to keep in sync.
 
 ```
-<span lang="en">Last updated</span><span lang="pt-BR">Última atualização</span>
+<span lang="en">Last updated</span>
+<span lang="pt-BR">Última atualização</span>
+	  
 <p lang="en">An English paragraph.</p>
 <p lang="pt-BR">Um parágrafo em português.</p>
 ```
 
-- `css/style.css` only shows the language the visitor picked, the EN / PT button just flips it.
-- Anything with **no** `lang` attribute shows up in both (names, hardware lists, lines that mix languages).
-- CSS can't switch two things: the tab title (`<title data-pt="...">`) and image descriptions (`<img alt="..." data-alt-pt="...">`), so `scripts/site.js` takes care of those.
-- Edit both languages together, in the same commit. There's no separate translation file to keep in sync.
-
-<a id="notes"></a>
+- The stylesheet [*`"css/style.css"`*](https://github.com/sixaelsixaelsixael/prataecera/blob/38dba7c2075c70c2cb7a4172fd23dcee3e77b13e/css/style.css) handles displaying the language selected by the visitor ~ `the EN / PT navigation bar button at the top of each page toggles between the 2 options.`
+- If you see lines with **no** `language` attribute, it's usually intentionally meant to not be translatable via script (names, hardware lists, lines that mix languages).
+- [*`"scripts/site.js"`*](https://github.com/sixaelsixaelsixael/prataecera/blob/38dba7c2075c70c2cb7a4172fd23dcee3e77b13e/scripts/site.js) handles the language translations for tab titles (`<title data-pt="...">`) and image descriptions (`<img alt="..." data-alt-pt="...">`) because CSS can't switch them.
 
 ### The note format (for `log-entries/`)
 
-Name the file `YYYY-MM-DD-short-slug.txt` (or `.md`), like `2026-10-19-first-note.txt`. Inside, it looks like this:
+Name your new note file `YYYY-MM-DD-insert-title-here.txt` Inside, it should follow the template and look like this:
 
 ```
 Short title
@@ -198,10 +228,10 @@ Parágrafo em português. Links: [isto](https://example.com).
 Outro parágrafo em português.
 ```
 
-- The Portuguese part is optional, whatever's missing just stays in English.
-- If a file's name doesn't look like `YYYY-MM-DD-slug.md/.txt`, it gets skipped with a yellow warning (`.gitkeep.txt` included, that one's fine).
+- The translation part is optional, and only applies if we want the note translated
+- If a file's name and contents don't match the template above, it gets skipped with a yellow warning (`.gitkeep.txt` included, that one's fine). and the translation won't execute.
 
-> Don't hand-edit anything between the `LOG:START` / `LOG:END` markers, the next build just overwrites it.
+> **Do not** hand-edit any lines between the `LOG:START` / `LOG:END` markers, the next build will overwrite it.
 
 ```
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⡀
@@ -287,144 +317,99 @@ Outro parágrafo em português.
 ⠀⠀⠀⠀⠈⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠻⠃⠀⠀⠀⠀⠀⠀⠀⠈⠻⠋
 ```
 
-<a id="s3"></a>
+## 3. So.. Which route do I use? ( ╹ -╹)?
 
-## 3. Which route do I use? ( ╹ -╹)?
+| I want to...                                                                                                  | Use                             | Notes                                                                                            |
+|---------------------------------------------------------------------------------------------------------------|---------------------------------|--------------------------------------------------------------------------------------------------|
+| Add, fix or delete a log entry and/or make quick html edits using my mobile device or a different workstation | [GitHub](#a1)                   | The build handles the rest.                                                                      |
+| Change CSS or JS (`css/`, `scripts/`)                                                                         | [Git Bash](#s5)                 | Test it locally first.                                                                           |
+| Edit lots of files + batch commit the changes from my main workstation                                        | [Git Bash](#s5)                 | Remember to update the page's footer date.                                                       |
+| Change something in the Neocities dashboard                                                                   | **Avoid.** See [section 6](#s6) | Im tryna tell yall stay away from this bc u can forget where u save versions of things asdfghjkl |
 
-| I want to... | Use | Notes |
-|---|---|---|
-| Add, fix or delete a log entry | [**A1**](#a1) (GitHub) or [**B5**](#b5) (notes from Git Bash) | The build handles the rest. |
-| Fix a typo or change a page | [**B**](#s5) (local) or [**A2**](#a2) (GitHub) | Remember to update the page's footer date. |
-| Change CSS or JS (`css/`, `scripts/`) | [**B**](#s5) (local) | Test it locally first. |
-| Add several things at once | [**B**](#s5) | One commit, one deploy, done. |
-| Change something in the Neocities dashboard | **Avoid.** See [**C**](#s6) | Im tryna tell yall stay away from this! lol. |
+## 4. Commit directly on GitHub (website or phone)
 
-<a id="s4"></a>
+### Add, edit or delete a log note
 
-## 4. Route A - commit directly on GitHub (website or phone)
-
-<a id="a1"></a>
-
-### A1. Add, edit or delete a log note
-
-1. On the [repo](https://github.com/sixaelsixaelsixael/prataecera) page, open `log-entries/` (if the folder's gone, just type `log-entries/` in the file name when you create a file and GitHub makes it).
+1. On the [repo](https://github.com/sixaelsixaelsixael/prataecera) page, open [/log-entries](https://github.com/sixaelsixaelsixael/prataecera/tree/38dba7c2075c70c2cb7a4172fd23dcee3e77b13e/log-entries)
 2. Make a new file named like `2026-10-19-my-note.txt` (or open an existing one).
 3. Write your note in the [format above](#notes).
 4. Commit **straight to the `main` branch** (not "create a new branch").
 
-About a minute later the workflow ([section 2](#s2)) has rebuilt the log and deployed. To take an entry down, just delete its note file and commit.
+About a minute later the workflow ([section 2](#s2)) has rebuilt the log and deployed. *To take a log entry down, just delete its note file and commit the change.*
 
-<a id="a2"></a>
-
-### A2. Edit any other file on GitHub
+### Edit any other file on GitHub
 
 Open the file, make your change, commit to `main`.
 
-Footer dates do **not** change by themselves for ordinary page edits - make sure 2 edit the date in the footer in the same commit.
+Footer dates do **not** change by themselves for ordinary page edits - make sure 2 edit the date in the footer before you commit a change.
 
-### After any Route A commit
+### After any GitHub commit
 
-- **Your local folder is now behind GitHub** (the bot adds its own commit too).
-- So run `git pull` before you touch anything locally.
-- Peek at the **Actions** tab: green check = deployed.
+- Your local folder is now behind GitHub aka *"stale"* :3
+- Run `git pull` before changing any local files.
+- Peek at the *Actions* tab: green check = deployed.
 
-<a id="s5"></a>
+## 5. Commit from Git Bash in your local `pecweb` folder
 
-## 5. Route B - commit from Git Bash in your local `pecweb` folder
-
-<a id="b0"></a>
-
-### B0. Start of every session
+### Start of every session
 
 ```
 cd "/path/to/pecweb"    # or type "cd " and drag the folder in
-                        # Windows: right click the folder, open Git Bash
+                        Windows: right click the folder, open Git Bash
 git status -sb          # shows "behind N" if GitHub has newer commits
-git pull                # bring them down BEFORE you edit anything
+git pull                # brings our local folder up to date with the repo
 ```
 
-<a id="b1"></a>
-
-### B1. The standard flow
+### The standard flow
 
 ```
-git pull                           # 1. latest from GitHub first
+git pull                           # 1. pulls changed files from the repo
                                    # 2. edit your files
-git status                         # 3. see what changed
-git add .                          # 4. stage everything
-git commit -m "what I changed"     # 5. snapshot with a note
+git status                         # 3. shows a list of the files changed
+git add .                          # 4. stages everything
+git commit -m "what I changed"     # 5. "snapshot" with a note
 git push                           # 6. upload; both sites update
 ```
 
-<a id="b2"></a>
+After your Git push, the workflow [will execute automatically](#s2). If you added or changed a note, the gitbot commits the rebuilt log. **\** the folder on our SSD becomes stale, so be sure to always `git pull` before your next local edit.**
 
-### B2. After your push
+### `git pull` refuses: "Your local changes would be overwritten"
 
-From here the workflow does its thing ([section 2](#s2)). If you added a note, the bot commits the rebuilt log, which means **your local folder is behind again, so `git pull` before your next edit.**
+This is just Git protecting your uncommitted edits to a file that GitHub also changed. That way you dont lose your progress! :)
 
-<a id="b3"></a>
-
-### B3. `git pull` refuses: "Your local changes would be overwritten"
-
-Don't panic, Git is just protecting your uncommitted edits to a file that GitHub also changed.
-
-```
-Pull blocked
- |
- +-- The listed files are edits you MADE ON PURPOSE and want to keep
- |      git add <files>
- |      git commit -m "my edits"
- |      git pull            (if Git reports a conflict, see below)
- |
- +-- The listed files are unwanted or damaged local changes
- |      cp <file> ../<file>.backup      (safety copy first)
- |      git restore <file>
- |      git pull
- |
- +-- Not sure
-        git diff <file>                 (read the changes)
-        or:  git stash  ->  git pull  ->  git stash pop
-```
+Commit the edits you want to keep (`git add`, `git commit`), then `git pull` again. If you dont want the changes commited run `git restore <file>`, then git pull.
 
 If you get a conflict, the file will have `<<<<<<< HEAD` … `=======` … `>>>>>>>` in it. Open it, keep the version you want, delete the three marker lines, then `git add .` and `git commit`.
 
-<a id="b4"></a>
+### `git push` is rejected ("fetch first")
 
-### B4. `git push` is rejected ("fetch first")
+GitHub has a newer commit than you (usually the bot's). Just run `Git pull`, then `Git push` again. If an editor pops up asking for a merge message, save and close it.
 
-GitHub has a newer commit than you (usually the bot's). Just `git pull`, then `git push` again. If an editor pops up asking for a merge message, save and close it.
+### Batch commit logs entries with Git Bash.
 
-<a id="b5"></a>
+Drop your note files into `log-entries/` with the right names/template structure, then do [the standard flow](#b1). Workflows and scripts should execute in that one commit, check the git page + neocities to confirm your new log shows up.
 
-### B5. Notes from Git Bash (batch)
-
-Drop your note files into `log-entries/` with the right names, then do [B1](#b1). Everything in that one commit goes live together, and you never have to run `build_log.py` yourself.
-
-### Local-only habits
+### ++* Local-only habits \*++
 
 - Only edit files in an editor set to **UTF-8 without BOM**. Saving as ANSI turns all the accents and symbols into `?`.
 - If you run `python3 scripts/build_log.py` locally to test, it'll edit `site/sitemap.html` and its footer date. The bot does the same thing on GitHub anyway, so don't commit your local build results unless you mean to.
 
-<a id="s6"></a>
+## 6. Edit directly on Neocities
 
-## 6. Route C - edit directly on Neocities
+**Nothing flows from our Neocities dashboard back to GitHub.** There's no pipeline for this (none has been written), therefore anything changed or uploaded in the Neocities dashboard only exists on Neocities.
 
-**Nothing flows from Neocities back to GitHub.** There's no pipeline for that (none has been written), so anything you change or upload in the Neocities dashboard only exists on Neocities.
+| On my Neocities dashboard I..                          | What happens at the next deploy                                                                                                |
+|--------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------|
+| Edited a file that the workflow deploys                | It'll eventually get **overwritten** by the repo's version, since the deploy re-uploads any file that's different.             |
+| Uploaded a file the workflow does not deploy           | It stays, since we have `cleanup` set to `false`.                                                                              |
+| Deleted a file that the workflow deploys               | It comes right back at the next deploy.                                                                                        |
+| Nothing, but you moved or renamed the file in the repo | The new copy goes up, but the old one **remains** at its old address. Be sure to delete it by hand in the Neocities dashboard. |
 
-| What you did on Neocities | What happens at the next deploy |
-|---|---|
-| Edited a file that the workflow deploys | It'll probably get **overwritten** by the repo's version, since the deploy re-uploads any file that's different. |
-| Uploaded a file the workflow does not deploy | It stays, since `cleanup` is `false`. |
-| Deleted a file that the workflow deploys | It comes right back at the next deploy. |
-| Nothing, but you moved or renamed the file in the repo | The new copy goes up, but the old one **sticks around** at its old address (`cleanup` is `false` again). Delete it by hand in the Neocities dashboard. |
-
-If you did edit something on Neocities and want to keep it:
+If you made an edit to a file on Neocities and want to keep it:
 
 1. Download (or copy) the file from Neocities.
 2. Put it in the same spot in your local `pecweb` folder.
-3. Commit and push it ([Route B](#s5)).
-
-<a id="s7"></a>
+3. Commit and push the changes ([section 5](#s5)).
 
 ## 7. Bring your local folder in line with GitHub (one time)
 
@@ -439,10 +424,10 @@ git reset --hard origin/main         # tracked files become identical to GitHub
 git status -sb                       # expect:  ## main...origin/main  and nothing else
 ```
 
-- `git reset --hard` **throws away uncommitted edits to tracked files**, that's why we save the safety copy first. If there's a file you only made locally and want to keep, copy it somewhere else first.
-- It won't touch untracked or ignored files (audio, `.psd`, `_notes/`).
-- Any `??` lines left in `git status` are just untracked files, delete them or ignore them.
-- Gentler option: `git restore <file>` on just the files you need, then `git pull`.
+- [*"Git reset"*](https://git-scm.com/docs/git-reset) **throws away uncommitted edits to tracked files**, so if there's a file you only made/changed locally and want to keep, copy it somewhere else first.
+- files listed in our [*.gitignore.txt*](https://github.com/sixaelsixaelsixael/prataecera/blob/main/.gitignore) remain unaffected (audio, .psd, \_notes/, etc...).
+- If you see any *"??"* lines left after running `git status`, those are usually just untracked files, delete them or ignore them.
+- Gentler option: [*Git restore &lt;insert-file-names-here&gt;*](https://git-scm.com/docs/git-restore) on just the files you need, then `Git pull`.
 
 ```
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡠⡂⡢⡂⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡂⡀⡀⡀
@@ -490,35 +475,35 @@ git status -sb                       # expect:  ## main...origin/main  and nothi
 ⠀⠀⠀⠀⠀⠀⠀⠀⡠⡺⡪⡊⡂
 ```
 
-<a id="s8"></a>
-
 ## 8. Command reference
 
-| Command | What it does |
-|---|---|
-| `cd "/path/to/pecweb"` | Go to the site folder. Use quotes if the path has spaces. |
-| `pwd` | Print the folder you are in. |
-| `ls` | List files (lowercase L). |
-| `git status` | Show changed files and the branch. Add `-sb` for the short version. |
-| `git diff` | Show line-by-line changes in files you have not staged. `q` leaves the viewer. |
-| `git diff <file>` | Same, for one file. |
-| `git log --oneline -10` | The last 10 commits, one line each. |
-| `git fetch origin` | Download GitHub's latest without changing your files. |
-| `git pull` | Fetch and merge GitHub's latest into your folder. Always do this first! |
-| `git add .` | Stage every change for the next commit (space, then dot). |
-| `git add <file>` | Stage one file. |
-| `git commit -m "note"` | Save a snapshot of what is staged, with a short note. |
-| `git push` | Upload your commits to GitHub; this triggers the deploy. |
-| `git restore <file>` | Throw away your uncommitted edits to a file. No undo! |
-| `git restore --staged <file>` | Unstage a file; keeps your edits. |
-| `git stash` / `git stash pop` | Set your edits aside / bring them back. |
-| `git reset --hard origin/main` | Make tracked files identical to GitHub. Destroys uncommitted edits. |
-| `git ls-files` | List every tracked file. |
-| `git remote -v` | Show which GitHub repo this folder is connected to. |
-| `git config --global --list` | Show your saved Git settings. |
-| `git clone <url>` | Copy the repo onto a new computer. |
-| `grep -rn "^<<<<<<<" .` | Find leftover merge-conflict markers (see [B3](#b3)). |
-| `python3 scripts/build_log.py` | Rebuild the log locally. You normally won't need this. |
+| Command                        | What it does                                                                    |
+|--------------------------------|---------------------------------------------------------------------------------|
+| `cd "/path/to/pecweb"`         | Go to the site folder. Use quotes if the path has spaces.                       |
+| `pwd`                          | "Prints" the folder you are in.                                                 |
+| `ls`                           | List files (lowercase L).                                                       |
+| `git status`                   | Shows changed files and the branch. Add `-sb` for the short version.            |
+| `git diff`                     | Shows line-by-line changes in files you have not staged. `q` leaves the viewer. |
+| `git diff <file>`              | Same, for one file.                                                             |
+| `git log --oneline -10`        | The last 10 commits, one line each.                                             |
+| `git fetch origin`             | Download GitHub's latest without changing your files.                           |
+| `git pull`                     | Fetch and merge GitHub's latest into your folder. Always do this first!         |
+| `git add .`                    | Stage every change for the next commit (space, then dot).                       |
+| `git add <file>`               | Stage one file.                                                                 |
+| `git commit -m "note"`         | Save a snapshot of what is staged, with a short note.                           |
+| `git push`                     | Upload your commits to GitHub; this triggers the deploy.                        |
+| `git restore <file>`           | Throw away your uncommitted edits to a file. No undo!                           |
+| `git restore --staged <file>`  | Unstage a file; keeps your edits.                                               |
+| `git stash` / `git stash pop`  | Set your edits aside / bring them back.                                         |
+| `git reset --hard origin/main` | Make tracked files identical to GitHub. Destroys uncommitted edits.             |
+| `git ls-files`                 | List every tracked file.                                                        |
+| `git remote -v`                | Show which GitHub repo this folder is connected to.                             |
+| `git config --global --list`   | Show your saved Git settings.                                                   |
+| `git clone <url>`              | Copy the repo onto a new computer.                                              |
+| `grep -rn "^<<<<<<<" .`        | Find leftover merge-conflict markers (see [B3](#b3)).                           |
+| `python3 scripts/build_log.py` | Rebuild the log locally. You normally won't need this.                          |
+
+The commands we use most are in listed in [`resources/list-of-git-commands.txt`](https://github.com/sixaelsixaelsixael/prataecera/blob/main/resources/list%20of%20git%20commands.txt). We also lightly touch on and reference/hotlink these commands on various sections through out this sheet;
 
 ### First-time setup on a computer
 
@@ -527,29 +512,6 @@ git config --global user.name "your name"
 git config --global user.email "your-noreply-email"
 git config --global --add safe.directory "<path to the folder>"   # only for drives that do not record owners
 ```
-
-<a id="s9"></a>
-
-## 9. Troubleshooting
-
-Some common issues i've run into here n there and tips+remedies that have proved helpful:
-
-| Symptom | Likely cause | Fix |
-|---|---|---|
-| `git pull` blocked: "local changes would be overwritten" | You have uncommitted edits to a file GitHub also changed | See [B3](#b3). |
-| `git push` rejected: "fetch first" | GitHub has a newer commit (often the bot's) | `git pull`, then `git push`. |
-| An editor opens during `git pull` | Git wants a merge message | Save and close it. |
-| `<<<<<<< HEAD` text on a page or in a file | Merge-conflict markers were committed or left | `grep` check from the [command list](#s8); fix; commit. |
-| Accents turn into `?` or odd symbols | A file saved in the wrong encoding | `git restore <file>`, `git pull`; edit only in UTF-8 without BOM. |
-| New note does not appear | Wrong file name, empty note, or committed to another branch | Check the name (`YYYY-MM-DD-slug.txt`), commit to `main`, read the build step in Actions. |
-| Yellow warning "Skipped '...': name must look like..." | A file in `log-entries/` is not a dated note (for example `.gitkeep.txt`) | Rename it, delete it, or ignore the warning. |
-| Red X on "Build log" but the site deployed | The build script failed; the deploy continues by design | Open the run, read the error under Annotations. |
-| Red X on "Deploy to Neocities" | Secret missing or mistyped, or Neocities is down | Check the run log; re-run with "Run workflow". |
-| Site looks unchanged after a push | Browser cache, or the run has not finished | Wait for the green check; private tab or Ctrl+Shift+R. |
-| Footer date did not change on a page you edited | The script only changes the sitemap's date, and only when the log changes | Edit the footer date yourself. |
-| Local folder says "behind N" | GitHub has commits you do not (phone edits, bot commits) | `git pull`. |
-
-<a id="rules"></a>
 
 ## Rules of thumb ദ്ദി(˵ •̀ ᴗ - ˵ ) ✧
 
@@ -561,14 +523,22 @@ Some common issues i've run into here n there and tips+remedies that have proved
 - **After a push, look at the Actions tab** before assuming Neocities has updated.⚞^. .^⚟
 - **⤷ The repo is public.** Anything committed, including notes, can be read by anyone. Keep drafts outside the repo until you want them live゛ˎˊ˗
 
-> **!+ IMPORTANT +!**
->
-> Never put tokens, passwords, or sensitive documents in your main branch!!!!
->  The Neocities key should live only in GitHub's encrypted secrets.
+## 9. Troubleshooting
+
+Some common issues i've run into here n there and tips+remedies that have proved helpful:
+
+- **git pull blocked or git push rejected:** see [pull refuses](#b3) and [push rejected](#b4) above.
+- **Language accents turn into `"?"`:** usually happens when the file got saved in the wrong encoding. make sure file is set to UTF-8 with BOM off. alternativly you can run [*Git restore &lt;insert-file-name-here&gt;*](https://git-scm.com/docs/git-restore) command, and just make your changes to your file again. but reminder to make sure UTF-8 without BOM.
+- **New note doesn't show up in logs:** check the file name matches your template however you have it set in the script. (`we use YYYY-MM-DD-slug.txt` out of preference, whatever works for u!) also check that your note was commited to `main`.
+- **Site looks the same after a push:** the workflow.yml usually takes a min or two to fully execute and reflect changes. wait for the green check to show in Actions, then refresh the page and it should be good, if not maybe try to reset cache.
+- **Footer date didn't change:** only the sitemap's changes by itself, edit the others by hand.
+
+**!+ IMPORTANT +!**
+
+Never put tokens, passwords, or sensitive documents in your main branch!!!!  
+The Neocities key should live only in GitHub's encrypted secrets.
 
 ♬ ｡･:\*:･ﾟ✧･ﾟ:\*:･｡ ♬ ｡･:\*:･ﾟ✧･ﾟ:\*:･｡ ♬
-
-<a id="end"></a>
 
 ## PURASINTONIA++𝄞⨾ Prata+Cera… 978..★⋆𝄞⋆♡☆\*:·ﾟ
 
@@ -667,3 +637,7 @@ LONJJJLNONNNNNNNLLNLLLLLLJJJHHFFDJLFHLJJNHHLLHFJNNFDFJONHFDLHJFJDHHDHLNNNNNOOOON
                                                         @@@@@@@@@@@@@@@@@@@@@@@@@@@@
 ★
 ```
+
+~ Last updated 19.12.2026 ~
+
+𝄞⨾ Prata+Cera… 978..★⋆𝄞⋆♡☆\*:·ﾟ
